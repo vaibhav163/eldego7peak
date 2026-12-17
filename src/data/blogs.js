@@ -12,7 +12,7 @@ export const BLOGS = [
     date: "2026-12-17",
     dateLabel: "17 December 2026",
     cover: "/assets/images/blogs/eldeco-whispers-of-wonder-sector-22d.webp",
-    coverAlt: "Eldeco Whispers of Wonder, Sector 22D, Yamuna Expressway, Greater Noida — entrance and residential towers, artistic impression",
+    coverAlt: "Eldeco Whispers of Wonder, Sector 22D, Yamuna Expressway, Greater Noida — entrance and residential towers",
     excerpt:
       "Eldeco Whispers of Wonder brings 3 BR VRV air-conditioned homes to Sector 22D on the Yamuna Expressway, with a swimming pool, box cricket, mini football court, amphitheatre and palm tree avenue. Here are the verified project details, amenities, location advantages and RERA registration.",
     faqs: [
