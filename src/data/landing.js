@@ -34,6 +34,31 @@ function pick(filter) {
   return PROJECTS.filter(filter).sort(byStatus);
 }
 
+// Visible FAQs on the 2 BHK Flats in Noida page — also used for its
+// FAQPage schema in routes.jsx, so the two always match.
+export const NOIDA_2BHK_FAQS = [
+  {
+    q: "What is the price of a 2 BHK flat in Noida?",
+    a: "The price of a 2 BHK flat in Noida varies based on the location, project, configuration and possession status. For the latest price and availability, you can get in touch with our team on 8799756026.",
+  },
+  {
+    q: "Which sectors are best for buying a 2 BHK flat in Noida?",
+    a: "Sector 150, Sector 119 and the Noida Expressway belt (including Sector 93A) are the locations where Eldeco 2 BHK options are available on this page. The right sector depends on your budget, workplace connectivity and whether you want an ongoing or a ready-to-move home.",
+  },
+  {
+    q: "Are ready-to-move 2 BHK flats available in Noida?",
+    a: "Yes — completed Eldeco projects in Sector 119 and Sector 93A may have ready-to-move or resale 2 BHK options, subject to current availability. Call or WhatsApp 8799756026 to check before planning a visit.",
+  },
+  {
+    q: "Which Eldeco projects offer 2 BHK apartments in Noida?",
+    a: "Eldeco Live By The Greens (Sector 150, ongoing), Eldeco Aamantran, Eldeco Edge and Eldeco Inspire (Sector 119, completed) and Eldeco Olympia (Sector 93A Expressway, completed) offer 2 BHK configurations.",
+  },
+  {
+    q: "What are the key things to check before buying a 2 BHK apartment?",
+    a: "Check the project's RERA registration at up-rera.in, carpet area, total cost including stamp duty and registration, possession or occupancy status, maintenance charges and connectivity to metro, schools and hospitals.",
+  },
+];
+
 export const LANDING_PAGES = [
   {
     slug: "eldeco-new-launch-projects-in-greater-noida",
