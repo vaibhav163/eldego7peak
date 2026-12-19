@@ -418,7 +418,7 @@ function LeadForm({ kind }) {
       <label className="consent"><input type="checkbox" name="consent" required /><span>I agree to be contacted about this property enquiry.</span></label>
       <button type="submit" className="btn btn-solid" disabled={sending}>{sending ? "Sending…" : visit ? "Request a Site Visit" : "Request Details"}</button>
       {!visit ? <a className="btn wa-btn" href={wa(`Hi, I am interested in ${P.name}, Sector 150, Noida. Please share price, floor plans and site visit details.`)} target="_blank" rel="noopener">Chat on WhatsApp</a> : null}
-      <p className="fine">{visit ? "Visit appointments and unit availability are subject to confirmation." : "Enquiries handled by an authorized channel partner."}</p>
+      <p className="fine">{visit ? "Visit appointments and unit availability are subject to confirmation." : "Enquiries handled by an  ."}</p>
     </form>
   );
 }
@@ -478,7 +478,7 @@ export default function LiveGreensPage() {
       <style>{CSS}</style>
       <header className="lg-head">
         <div className="wrap">
-          <a className="lg-logo" href="/"><b>ELDECO PROPERTY GUIDE</b><span>Authorized Channel Partner</span></a>
+          <a className="lg-logo" href="/"><b>ELDECO  </b> </a>
           <button className="lg-burger" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>☰</button>
           <nav className={`lg-nav${menu ? " open" : ""}`}>
             <a href="/">Home</a><a href="/projects.html">Projects</a>
@@ -786,7 +786,7 @@ export default function LiveGreensPage() {
         </div>
         <div className="lg-foot-grid">
           <div>
-            <h3>Eldeco Property Guide</h3><div className="cp">Authorized Channel Partner</div><div className="gold-rule"></div>
+            <h3>Eldeco  </h3><div className="cp"> </div><div className="gold-rule"></div>
             <p>Explore Eldeco residential projects across Noida, Greater Noida and Yamuna Expressway.</p>
             <p><strong>Call / WhatsApp: <a href={`tel:+91${PHONE}`}>+91 87997 56026</a></strong></p>
           </div>
@@ -815,7 +815,7 @@ export default function LiveGreensPage() {
             <li><a href="/residential-projects-in-noida.html">Residential Projects in Noida</a></li>
           </ul></div>
         </div>
-        <p className="lg-disclaimer"><strong>Disclaimer:</strong> eldecogrp.com is operated by an authorized channel partner and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.</p>
+        <p className="lg-disclaimer"><strong>Disclaimer:</strong> eldecogrp.com is operated by an   and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.</p>
         <div className="lg-legal">
           <span>© 2026 eldecogrp.com</span>
           <span className="ext">

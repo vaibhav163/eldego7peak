@@ -249,7 +249,7 @@ export function AboutPage() {
             <a className="btn btn-solid" href="/projects.html">Explore Projects</a>
             <a className="btn btn-outline" href="#advisory">Know About Our Advisory</a>
           </div>
-          <p className="ab-hero-note">Independent property guide — not the official Eldeco Group website.</p>
+          <p className="ab-hero-note">Independent   — not the official Eldeco Group website.</p>
         </div>
         <div className="ab-photo">
           <img src="/assets/images/about/hero.webp" alt="Eldeco residential towers with landscaped greens" />
@@ -267,7 +267,7 @@ export function AboutPage() {
           <h2>The Eldeco Group Journey</h2>
           <p className="sub">A legacy of real estate development since 1985</p>
           <p>Eldeco Group has been part of North India&rsquo;s real estate landscape since 1985, with a portfolio spanning residential apartments, townships and commercial developments.</p>
-          <p>Its presence includes Lucknow, Noida, Greater Noida and other North Indian cities. This property guide focuses on residential projects across Noida, Greater Noida and the Yamuna Expressway.</p>
+          <p>Its presence includes Lucknow, Noida, Greater Noida and other North Indian cities. This   focuses on residential projects across Noida, Greater Noida and the Yamuna Expressway.</p>
           <div className="ab-icons3">
             <div>{I.building}<b>Residential Communities</b></div>
             <div>{I.homes}<b>Integrated Townships</b></div>
@@ -336,14 +336,14 @@ export function AboutPage() {
             </article>
           ))}
         </div>
-        <p className="ab-note" style={{ textAlign: "center", marginTop: 22 }}>Project counts refer to listings on this property guide. Images are illustrative.</p>
+        <p className="ab-note" style={{ textAlign: "center", marginTop: 22 }}>Project counts refer to listings on this  . Images are illustrative.</p>
       </div></section>
 
       <section id="advisory"><div className="wrap ab-split rev">
         <div className="ab-copy">
           <h2>Your Property Advisory &amp; Homebuying Support</h2>
           <div className="gold-rule"></div>
-          <p>eldecogrp.com is an independent property guide that helps buyers explore Eldeco projects in Noida, Greater Noida and along the Yamuna Expressway. We assist with project comparisons, pricing enquiries and planned site visits.</p>
+          <p>eldecogrp.com is an independent   that helps buyers explore Eldeco projects in Noida, Greater Noida and along the Yamuna Expressway. We assist with project comparisons, pricing enquiries and planned site visits.</p>
           <div className="ab-adv">
             <div>{I.building}<h3>Project Shortlisting</h3><p>Compare locations and home configurations.</p></div>
             <div>{I.coins}<h3>Price &amp; Payment Guidance</h3><p>Request current cost sheets and payment details.</p></div>
@@ -394,8 +394,8 @@ export const CONTACT_FAQS = [
   { q: "How can I enquire about Eldeco projects?", a: "Call or WhatsApp our property advisory team on +91 87997 56026, or submit the contact form with your preferred location, interested project and home configuration." },
   { q: "Can I request the latest price and floor plans?", a: "Yes. Share the project name and configuration through the form, call or WhatsApp, and our team will share the latest price details and floor plans available for that project. Prices are shared on request and vary by unit, floor and availability." },
   { q: "How can I arrange a project site visit?", a: "Submit the enquiry form or message us on WhatsApp with your preferred project and a suitable date and time. Our team will confirm the visit appointment with you; visits are subject to confirmation." },
-  { q: "Which locations do you cover?", a: "We cover Eldeco residential projects in Noida, Greater Noida and along the Yamuna Expressway — 23 projects are listed on this property guide." },
-  { q: "Is this the official Eldeco Group website?", a: "No. eldecogrp.com is an independent property advisory website operated by an authorized channel partner, not the official Eldeco Group website. Please verify project details and RERA registration on the official website and UP RERA before purchase." },
+  { q: "Which locations do you cover?", a: "We cover Eldeco residential projects in Noida, Greater Noida and along the Yamuna Expressway — 23 projects are listed on this  ." },
+  { q: "Is this the official Eldeco Group website?", a: "No. eldecogrp.com is an independent property advisory website operated by an  , not the official Eldeco Group website. Please verify project details and RERA registration on the official website and UP RERA before purchase." },
 ];
 
 function FaqAccordion({ faqs }) {
@@ -518,7 +518,7 @@ export function NotFoundPage() {
   return (
     <NdPage>
       <section className="nd-hero"><div className="wrap" style={{ textAlign: "center" }}>
-        <span className="eyebrow" style={{ justifyContent: "center" }}>Authorized Channel Partner</span>
+        <span className="eyebrow" style={{ justifyContent: "center" }}> </span>
         <h1 style={{ marginLeft: "auto", marginRight: "auto" }}>404 — Page Not Found</h1>
         <div className="gold-rule" style={{ margin: "14px auto" }}></div>
         <p className="lead" style={{ marginLeft: "auto", marginRight: "auto" }}>Oops, this page does not exist. Explore Eldeco Group projects in Noida, Greater Noida &amp; Yamuna Expressway instead.</p>
