@@ -318,7 +318,7 @@ export default function ProjectTemplate({ p }) {
           <div className="lg-rera">{I.doc}<div>
             <b>RERA details</b>
             {p.rera
-              ? <p>UP RERA Reg. No.: {p.rera}. Verify {isLG(p) ? "phase-wise " : ""}registration and possession details on <a href="https://www.up-rera.in/" target="_blank" rel="noopener">UP RERA</a>. Details sourced from the <a href={p.official} target="_blank" rel="noopener">official Eldeco Group project page</a>.</p>
+              ? <p>UP RERA Reg. No.: {p.rera}. Verify {isLG(p) ? "phase-wise " : ""}registration and possession details on <a href="https://www.up-rera.in/" target="_blank" rel="noopener">UP RERA</a>.</p>
               : <p>RERA registration number {done ? "is not published in the details available with us for this completed project" : "is not published yet — coming soon"}. Verify the latest status on <a href="https://www.up-rera.in/" target="_blank" rel="noopener">UP RERA</a> before booking.  </p>}
           </div></div>
         </div>

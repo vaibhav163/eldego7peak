@@ -539,7 +539,7 @@ export default function LiveGreensPage() {
           </div>
           <div className="lg-rera">{I.doc}<div>
             <b>RERA details</b>
-            <p>UP RERA Reg. No.: {P.rera}. Verify phase-wise registration and possession details on <a href="https://www.up-rera.in/" target="_blank" rel="noopener">UP RERA</a>. Details sourced from the <a href={P.official} target="_blank" rel="noopener">official Eldeco Group project page</a>.</p>
+            <p>UP RERA Reg. No.: {P.rera}. Verify phase-wise registration and possession details on <a href="https://www.up-rera.in/" target="_blank" rel="noopener">UP RERA</a>.</p>
           </div></div>
         </div>
         <aside className="lg-formcard" id="enquire">
