@@ -569,11 +569,11 @@ export default function LiveGreensPage() {
           <p>Designed for active living, these <strong>2 &amp; 3 BHK apartments in Sector 150, Noida</strong> bring together outdoor recreation, fitness and social spaces.</p>
         </div>
         <div className="lg-amen">
-          <figure className="big"><img src={`${IMG}/amen-cricket.webp`} alt="Cricket pitch — illustrative image" loading="lazy" /><figcaption>Cricket Pitch</figcaption><span className="lg-illus">Illustrative image</span></figure>
-          <figure><img src={`${IMG}/amen-clubhouse.webp`} alt="Clubhouse — illustrative image" loading="lazy" /><figcaption>Clubhouse</figcaption><span className="lg-illus">Illustrative image</span></figure>
-          <figure><img src={`${IMG}/amen-pool.webp`} alt="Swimming pool — illustrative image" loading="lazy" /><figcaption>Swimming Pool</figcaption><span className="lg-illus">Illustrative image</span></figure>
-          <figure><img src={`${IMG}/amen-gym.webp`} alt="Gym — illustrative image" loading="lazy" /><figcaption>Gym</figcaption><span className="lg-illus">Illustrative image</span></figure>
-          <figure><img src={`${IMG}/amen-tennis.webp`} alt="Lawn tennis court — illustrative image" loading="lazy" /><figcaption>Lawn Tennis Court</figcaption><span className="lg-illus">Illustrative image</span></figure>
+          <figure className="big"><img src={`${IMG}/amen-cricket.webp`} alt="Cricket pitch —  " loading="lazy" /><figcaption>Cricket Pitch</figcaption><span className="lg-illus"> </span></figure>
+          <figure><img src={`${IMG}/amen-clubhouse.webp`} alt="Clubhouse —  " loading="lazy" /><figcaption>Clubhouse</figcaption><span className="lg-illus"> </span></figure>
+          <figure><img src={`${IMG}/amen-pool.webp`} alt="Swimming pool —  " loading="lazy" /><figcaption>Swimming Pool</figcaption><span className="lg-illus"> </span></figure>
+          <figure><img src={`${IMG}/amen-gym.webp`} alt="Gym —  " loading="lazy" /><figcaption>Gym</figcaption><span className="lg-illus"> </span></figure>
+          <figure><img src={`${IMG}/amen-tennis.webp`} alt="Lawn tennis court —  " loading="lazy" /><figcaption>Lawn Tennis Court</figcaption><span className="lg-illus"> </span></figure>
         </div>
         <div className="lg-amen-strip">
           <div>{I.ball} Half Basketball Court</div>
@@ -732,7 +732,7 @@ export default function LiveGreensPage() {
         <div className="lg-sim">
           {related.map((r) => (
             <div className="lg-card" key={r.slug}>
-              <div className="lg-card-img"><img src={r.images.hero} alt={`${r.name}, ${r.location}`} loading="lazy" /><span className="lg-illus">Illustrative image</span></div>
+              <div className="lg-card-img"><img src={r.images.hero} alt={`${r.name}, ${r.location}`} loading="lazy" /><span className="lg-illus"> </span></div>
               <div className="lg-card-body">
                 <h3>{r.name}</h3>
                 <div className="lg-card-meta">📍 {r.location}</div>
@@ -819,7 +819,6 @@ export default function LiveGreensPage() {
         <div className="lg-legal">
           <span>© 2026 eldecogrp.com</span>
           <span className="ext">
-            <a href="https://www.eldecogroup.com/" target="_blank" rel="noopener">Official Developer Website ↗</a><span>|</span>
             <a href="https://www.up-rera.in/" target="_blank" rel="noopener">Verify UP RERA ↗</a>
           </span>
         </div>

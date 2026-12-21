@@ -314,7 +314,7 @@ export function AboutPage() {
             </article>
           ))}
         </div>
-        <p className="ab-note" style={{ textAlign: "center", marginTop: 22 }}>Illustrative imagery. Features vary by project.</p>
+        <p className="ab-note" style={{ textAlign: "center", marginTop: 22 }}> ry. Features vary by project.</p>
         <p style={{ textAlign: "center" }}><a className="ab-link" href="/projects.html">Explore Residential Projects</a></p>
       </div></section>
 
@@ -327,7 +327,7 @@ export function AboutPage() {
         <div className="ab-cards">
           {LOCATIONS.map((l) => (
             <article className="ab-card" key={l.name}>
-              <div className="ph"><img src={l.img} alt={`Eldeco projects in ${l.name}`} /><span className="ab-illus">Illustrative image</span></div>
+              <div className="ph"><img src={l.img} alt={`Eldeco projects in ${l.name}`} /><span className="ab-illus"> </span></div>
               <div className="ab-card-body">
                 <h3>{l.name}</h3><div className="gold-rule" style={{ margin: "4px 0" }}></div><p>{l.text}</p>
                 <div className="ab-count">{l.count} projects listed</div>
@@ -358,7 +358,7 @@ export function AboutPage() {
         </div>
         <div className="ab-img">
           <img src="/assets/images/about/advisory.webp" alt="Property advisor discussing a floor plan with homebuyers" />
-          <span className="ab-illus">Illustrative image</span>
+          <span className="ab-illus"> </span>
         </div>
       </div></section>
 
@@ -434,7 +434,7 @@ export function ContactPage() {
         </div>
         <div className="ab-photo">
           <img src="/assets/images/contact/hero.webp" alt="Eldeco residential towers with landscaped entrance" />
-          <span className="ab-illus">Illustrative image</span>
+          <span className="ab-illus"> </span>
         </div>
       </section>
 
@@ -479,7 +479,7 @@ export function ContactPage() {
         </div>
         {LOCATIONS.map((l) => (
           <article className="ab-card" key={l.name}>
-            <div className="ph"><img src={`/assets/images/contact/loc-${l.name === "Noida" ? "noida" : l.name === "Greater Noida" ? "gn" : "ye"}.webp`} alt={`Eldeco projects in ${l.name}`} /><span className="ab-illus">Illustrative image</span></div>
+            <div className="ph"><img src={`/assets/images/contact/loc-${l.name === "Noida" ? "noida" : l.name === "Greater Noida" ? "gn" : "ye"}.webp`} alt={`Eldeco projects in ${l.name}`} /><span className="ab-illus"> </span></div>
             <div className="ab-card-body">
               <h3>{l.name}</h3>
               <p><a className="ab-link" href={l.href}>Explore Projects →</a></p>

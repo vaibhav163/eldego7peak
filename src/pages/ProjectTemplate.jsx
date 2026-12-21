@@ -372,9 +372,9 @@ export default function ProjectTemplate({ p }) {
             <div className="lg-amen">
               {amenityPhotos.map(([src, caption, big]) => (
                 <figure key={src} className={big ? "big" : ""}>
-                  <img src={src} alt={`${p.name}${caption ? ` ${caption}` : ""} — ${isLG(p) ? "illustrative image" : "official project image"}`} loading="lazy" />
+                  <img src={src} alt={`${p.name}${caption ? ` ${caption}` : ""} — ${isLG(p) ? " " : "official project image"}`} loading="lazy" />
                   {caption ? <figcaption>{caption}</figcaption> : null}
-                  <span className="lg-illus">{isLG(p) ? "Illustrative image" : "Official project image"}</span>
+                  <span className="lg-illus">{isLG(p) ? " " : "Official project image"}</span>
                 </figure>
               ))}
             </div>
@@ -651,7 +651,7 @@ export default function ProjectTemplate({ p }) {
         <div className="lg-legal">
           <span>© 2026 eldecogrp.com</span>
           <span className="ext">
-            <a href="https://www.eldecogroup.com/" target="_blank" rel="noopener">Official Developer Website ↗</a><span>|</span>
+            
             <a href="https://www.up-rera.in/" target="_blank" rel="noopener">Verify UP RERA ↗</a>
           </span>
         </div>

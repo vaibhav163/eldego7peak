@@ -269,9 +269,7 @@ export function NewFooter({ hidePopup = false }) {
           </p>
           <div className="nd-legal">
             <span>© 2026 eldecogrp.com</span>
-            <span className="ext">
-              <a href="https://www.eldecogroup.com/" target="_blank" rel="noopener">Official Developer Website ↗</a>
-              <span>|</span>
+            |<span>
               <a href="https://www.up-rera.in/" target="_blank" rel="noopener">Verify UP RERA ↗</a>
             </span>
           </div>

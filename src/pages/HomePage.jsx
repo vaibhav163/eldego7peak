@@ -524,8 +524,8 @@ export default function HomePage() {
             ].map((c) => (
               <article className="hp-lcard" key={c.tag}>
                 <div className="hp-lcard-img">
-                  <img src={`/assets/images/home/${c.img}.webp`} alt={`${c.title} — illustrative image`} loading="lazy" />
-                  <span className="hp-illus">Illustrative image</span>
+                  <img src={`/assets/images/home/${c.img}.webp`} alt={`${c.title} —  `} loading="lazy" />
+                  <span className="hp-illus"> </span>
                 </div>
                 <div className="hp-lcard-body">
                   <span className="hp-tag">{c.tag}</span>
@@ -554,8 +554,8 @@ export default function HomePage() {
             ].map((c) => (
               <article className="hp-lcard" key={c.img}>
                 <div className="hp-lcard-img">
-                  <img src={`/assets/images/home/${c.img}.webp`} alt={`${c.title} — illustrative interior`} loading="lazy" />
-                  <span className="hp-illus">Illustrative interior</span>
+                  <img src={`/assets/images/home/${c.img}.webp`} alt={`${c.title} —  `} loading="lazy" />
+                  <span className="hp-illus"> </span>
                 </div>
                 <div className="hp-lcard-body">
                   <h3>{c.title}</h3>
@@ -578,8 +578,8 @@ export default function HomePage() {
       <section className="hp-cream">
         <div className="wrap hp-split">
           <div className="hp-photo hp-about-photo">
-            <img src="/assets/images/home/about.webp" alt="Eldeco residential community with landscaped gardens — illustrative image" loading="lazy" />
-            <span className="hp-illus">Illustrative image</span>
+            <img src="/assets/images/home/about.webp" alt="Eldeco residential community with landscaped gardens —  " loading="lazy" />
+            <span className="hp-illus"> </span>
           </div>
           <div className="hp-about">
             <span className="eyebrow">ABOUT THE DEVELOPER</span>
@@ -602,8 +602,8 @@ export default function HomePage() {
       <section>
         <div className="wrap hp-why-grid">
           <div className="hp-photo hp-why-photo">
-            <img src="/assets/images/home/why.webp" alt="Eldeco clubhouse and landscaped greens — illustrative image" loading="lazy" />
-            <span className="hp-illus">Illustrative image</span>
+            <img src="/assets/images/home/why.webp" alt="Eldeco clubhouse and landscaped greens —  " loading="lazy" />
+            <span className="hp-illus"> </span>
           </div>
           <div className="hp-why-copy">
             <h2>Why Choose an Eldeco Home?</h2>
@@ -630,8 +630,8 @@ export default function HomePage() {
             <h2>Frequently Asked Questions</h2>
             <p>Find answers about Eldeco residential projects, apartment configurations, pricing and site visits across Noida, Greater Noida and Yamuna Expressway.</p>
             <div className="hp-photo hp-faq-photo">
-              <img src="/assets/images/home/faq.webp" alt="Eldeco apartment balconies and greens — illustrative image" loading="lazy" />
-              <span className="hp-illus">Illustrative image</span>
+              <img src="/assets/images/home/faq.webp" alt="Eldeco apartment balconies and greens —  " loading="lazy" />
+              <span className="hp-illus"> </span>
             </div>
           </div>
           <div>
@@ -665,8 +665,8 @@ export default function HomePage() {
               <a className="btn btn-wa" href={wa("Hi, I am interested in Eldeco projects. Please share price details and availability.")} target="_blank" rel="noopener">Chat on WhatsApp</a>
             </div>
             <div className="hp-form-photo">
-              <img src="/assets/images/home/form.webp" alt="Landscaped gardens at an Eldeco residential project — illustrative image" loading="lazy" />
-              <span className="hp-illus">Illustrative image</span>
+              <img src="/assets/images/home/form.webp" alt="Landscaped gardens at an Eldeco residential project —  " loading="lazy" />
+              <span className="hp-illus"> </span>
             </div>
           </div>
           <div className="hp-form-side">
@@ -744,8 +744,6 @@ export default function HomePage() {
           <div className="hp-legal">
             <span>© 2026 eldecogrp.com</span>
             <span className="ext">
-              <a href="https://www.eldecogroup.com/" target="_blank" rel="noopener">Official Developer Website ↗</a>
-              <span>|</span>
               <a href="https://www.up-rera.in/" target="_blank" rel="noopener">Verify UP RERA ↗</a>
             </span>
           </div>
