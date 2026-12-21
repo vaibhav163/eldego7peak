@@ -395,7 +395,7 @@ export const CONTACT_FAQS = [
   { q: "Can I request the latest price and floor plans?", a: "Yes. Share the project name and configuration through the form, call or WhatsApp, and our team will share the latest price details and floor plans available for that project. Prices are shared on request and vary by unit, floor and availability." },
   { q: "How can I arrange a project site visit?", a: "Submit the enquiry form or message us on WhatsApp with your preferred project and a suitable date and time. Our team will confirm the visit appointment with you; visits are subject to confirmation." },
   { q: "Which locations do you cover?", a: "We cover Eldeco residential projects in Noida, Greater Noida and along the Yamuna Expressway — 23 projects are listed on this property guide." },
-  { q: "Is this the official Eldeco Group website?", a: "No. eldecogrp.com is an independent property advisory website operated by an authorized channel partner, not the official Eldeco Group website. Please verify project details and RERA registration on the official website and UP RERA before purchase." },
+  { q: "Is this the official Eldeco Group website?", a: "No. eldecogrp.com is an independent property advisory website operated by an  , not the official Eldeco Group website. Please verify project details and RERA registration on the official website and UP RERA before purchase." },
 ];
 
 function FaqAccordion({ faqs }) {
@@ -518,7 +518,7 @@ export function NotFoundPage() {
   return (
     <NdPage>
       <section className="nd-hero"><div className="wrap" style={{ textAlign: "center" }}>
-        <span className="eyebrow" style={{ justifyContent: "center" }}>Authorized Channel Partner</span>
+        <span className="eyebrow" style={{ justifyContent: "center" }}> </span>
         <h1 style={{ marginLeft: "auto", marginRight: "auto" }}>404 — Page Not Found</h1>
         <div className="gold-rule" style={{ margin: "14px auto" }}></div>
         <p className="lead" style={{ marginLeft: "auto", marginRight: "auto" }}>Oops, this page does not exist. Explore Eldeco Group projects in Noida, Greater Noida &amp; Yamuna Expressway instead.</p>

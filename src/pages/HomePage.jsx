@@ -35,7 +35,7 @@ export const HOME_FAQS = [
   },
   {
     q: "Is this the official Eldeco Group website?",
-    a: "No. This property guide is operated by an authorized channel partner for Eldeco Group projects in Noida, Greater Noida and Yamuna Expressway — it is not the official Eldeco Group website. Project details here are sourced from the official Eldeco Group website, eldecogroup.com.",
+    a: "No. This   is operated by an   for Eldeco Group projects in Noida, Greater Noida and Yamuna Expressway — it is not the official Eldeco Group website. Project details here are sourced from the official Eldeco Group website, eldecogroup.com.",
   },
 ];
 
@@ -366,7 +366,7 @@ function HomeForm() {
         <input type="checkbox" name="consent" required />
         <span>I agree to be contacted about my property enquiry.</span>
       </label>
-      <p className="hp-form-note">Enquiries are handled by an authorized channel partner, not the developer.</p>
+       
     </form>
   );
 }
@@ -408,9 +408,9 @@ export default function HomePage() {
 
       <header className="hp-head">
         <div className="wrap">
-          <a className="hp-logo" href="/" aria-label="Eldeco Property Guide — Home">
+          <a className="hp-logo" href="/" aria-label="  ELDECO — Home">
             <b>ELDECO</b>
-            <span>PROPERTY GUIDE</span>
+             
           </a>
           <button className="hp-burger" aria-label="Open menu" aria-expanded={navOpen} onClick={() => setNavOpen(!navOpen)}>☰</button>
           <nav className={`hp-nav${navOpen ? " open" : ""}`}>
@@ -429,7 +429,7 @@ export default function HomePage() {
       <section className="hp-hero">
         <div className="hp-hero-grid">
           <div className="hp-hero-copy">
-            <span className="eyebrow">Authorised Channel Partner</span>
+              
             <h1>Eldeco Projects in Noida &amp; Greater Noida <span className="sub">Including Yamuna Expressway</span></h1>
             <div className="gold-rule"></div>
             <p>Explore new launches, ongoing residential projects and ready-to-move homes across prime locations.</p>
@@ -505,7 +505,7 @@ export default function HomePage() {
               )}
             </div>
           ) : null}
-          <p className="hp-note">Project status and availability subject to confirmation. Images for reference.</p>
+          <p className="hp-note">   </p>
         </div>
       </section>
 
@@ -594,7 +594,7 @@ export default function HomePage() {
               <div><b>30,000+</b><span>Customers</span></div>
             </div>
             <a className="btn btn-solid" href="/about.html">Read More About Eldeco Group →</a>
-            <p className="hp-thirdparty">This is a third party property guide about the developer. We are not affiliated with Eldeco Group and do not have any official status with the builder.</p>
+               
           </div>
         </div>
       </section>
@@ -618,7 +618,7 @@ export default function HomePage() {
                 </div>
               ))}
             </div>
-            <p className="hp-why-foot">Features and amenities vary by project.</p>
+                
           </div>
         </div>
       </section>
@@ -644,7 +644,7 @@ export default function HomePage() {
                 {openFaq === i ? <div className="hp-faq-a">{f.a}</div> : null}
               </div>
             ))}
-            <p className="hp-faq-line">This property guide is operated by an authorized channel partner, not the official developer website.</p>
+             
           </div>
         </div>
       </section>
@@ -691,8 +691,8 @@ export default function HomePage() {
           </div>
           <div className="hp-foot-grid">
             <div className="hp-foot-brand">
-              <h3>Eldeco Property Guide</h3>
-              <div className="cp">Authorized Channel Partner</div>
+              <h3>  ELDECO</h3>
+              <div className="cp"> </div>
               <div className="gold-rule"></div>
               <p>Explore Eldeco residential projects across Noida, Greater Noida and Yamuna Expressway.</p>
               <p><strong>Call / WhatsApp: <a href={`tel:+91${PHONE}`}>+91 87997 56026</a></strong></p>
@@ -739,7 +739,7 @@ export default function HomePage() {
             </div>
           </div>
           <p className="hp-disclaimer">
-            <strong>Disclaimer:</strong> eldecogrp.com is operated by an authorized channel partner and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.
+            <strong>Disclaimer:</strong> eldecogrp.com is operated by an   and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.
           </p>
           <div className="hp-legal">
             <span>© 2026 eldecogrp.com</span>
