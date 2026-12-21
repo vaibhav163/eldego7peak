@@ -409,7 +409,7 @@ export default function HomePage() {
       <header className="hp-head">
         <div className="wrap">
           <a className="hp-logo" href="/" aria-label="  ELDECO — Home">
-            <b>ELDECO</b>
+            <img src="/assets/images/logo/eldeco-logo.png" alt="Eldeco Logo" width="120" height="40" />
              
           </a>
           <button className="hp-burger" aria-label="Open menu" aria-expanded={navOpen} onClick={() => setNavOpen(!navOpen)}>☰</button>

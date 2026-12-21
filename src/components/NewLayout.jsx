@@ -170,7 +170,7 @@ export function NewHeader({ active = "" }) {
     <header className="nd-head">
       <div className="wrap">
         <a className="nd-logo" href="/" aria-label="  ELDECO — Home">
-          <b>ELDECO</b>
+          <img src="/assets/images/logo/eldeco-logo.png" alt="Eldeco Logo" width="120" height="40" />
            
         </a>
         <button className="nd-burger" aria-label="Open menu" aria-expanded={navOpen} onClick={() => setNavOpen(!navOpen)}>☰</button>
