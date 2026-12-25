@@ -1216,6 +1216,126 @@ export const NEW_DESIGN_PAGES = {
     ctaAlt: "Sports courts and greens at Eldeco Ballads Of Bliss, Sector 22D",
   }),
 
+  "5-bhk-flats-in-noida": cfg({
+    city: "Noida",
+    areaHref: "/areas/noida.html",
+    crumb: "5 BHK Flats in Noida",
+    eyebrow: "Honest Status Update",
+    h1: "5 BHK Flats in Noida",
+    lead: "No Eldeco project currently offers a 5 BHK configuration in Noida. Explore the nearest 4 BHK alternatives below, or tell us your requirement and we will inform you of any 5 BHK launch.",
+    heroImg: P("eldeco-7-peaks-residences", "hero.webp"),
+    heroAlt: "Eldeco 7 Peaks Residences, Omicron 1A, Greater Noida — a 4 BHK alternative",
+    strip: [["building", "No 5 BHK Listing Yet"], ["pin", "Nearest 4 BHK Options"], ["key", "New Launch & Completed"], ["leaf", "Modern Amenities"]],
+    whyEyebrow: "The Straight Answer",
+    whyTitle: "Are Eldeco 5 BHK Flats Available in Noida?",
+    whyImg: P("eldeco-sylvan-view", "hero.webp"),
+    whyAlt: "Eldeco Sylvan View duplex penthouses, Sector 93A, Noida — a 4 BHK alternative",
+    whyBody: (
+      <>
+        Buyers regularly ask us for an <strong>Eldeco 5 BHK flat in Noida</strong>. To be straightforward:{" "}
+        <strong>no Eldeco project on our list offers a 5 BHK configuration at the moment</strong> — in Noida,
+        Greater Noida or on the Yamuna Expressway. The largest Eldeco homes available are <strong>4 BHK</strong>:
+        new launch and ongoing projects in Greater Noida, and completed projects in Noida Sector 119 and
+        Sector 93A. They are listed below as clearly-labelled alternatives.
+      </>
+    ),
+    benefits: [BENEFITS.family, BENEFITS.trust, BENEFITS.connectivity, BENEFITS.choice],
+    popular: [
+      ["4 BHK Alternatives", "#projects", "all"],
+      ["New Launch 4 BHK", "#projects", "newlaunch"],
+      ["Completed 4 BHK in Noida", "#projects", "completed"],
+      ["Alternative Price", "#noida-price", null],
+      ["Share 5 BHK Requirement", "#enquire", null],
+    ],
+    featuredEyebrow: "Clearly-Labelled Alternatives",
+    featuredTitle: "Nearest Alternatives — Eldeco 4 BHK Options",
+    featuredBody: (
+      <>
+        None of the projects below is 5 BHK — they are Eldeco's largest homes, <strong>4 BHK</strong> new launch
+        and ongoing projects in Greater Noida plus completed 4 BHK projects in Noida, listed as the nearest
+        alternatives.
+      </>
+    ),
+    emptyNote: (
+      <>
+        <strong>No Eldeco 5 BHK flat is currently available</strong> in Noida, Greater Noida or on the Yamuna
+        Expressway. The 5 projects below are 4 BHK alternatives. For a 5 BHK requirement, call or WhatsApp{" "}
+        <strong>8799756026</strong> and we will inform you if a 5 BHK Eldeco launch is announced.
+      </>
+    ),
+    tabs: [
+      ["all", "All 4 BHK Alternatives"],
+      ["newlaunch", "New Launch", "newlaunch"],
+      ["ongoing-alt", "Ongoing", "live-ongoing"],
+      ["completed", "Completed in Noida", "completed"],
+    ],
+    locationsTitle: "4 BHK Alternatives by Location",
+    locationsBody: "Where Eldeco's largest homes are — while we watch for any 5 BHK launch announcement.",
+    locations: [
+      loc("Omicron 1A, Greater Noida", "Omicron 1A, Greater Noida", P("eldeco-7-peaks-residences", "gallery-4.webp"),
+        "Pool deck at Eldeco 7 Peaks Residences, Omicron 1A, Greater Noida",
+        "4 BHK alternative: the new launch 7 Peaks Residences with 3 & 4 BHK homes.",
+        "/projects/eldeco-7-peaks-residences.html", null, FEATS_GREEN),
+      loc("Sigma 3, Greater Noida", "Sigma 3, Greater Noida", P("eldeco-quintessence", "hero.webp"),
+        "Eldeco Quintessence, Sigma 3, Greater Noida",
+        "4 BHK alternative: the new launch Quintessence with 3 & 4 BHK apartments.",
+        "/projects/eldeco-quintessence.html", null, FEATS_SOCIAL),
+      loc("Sector 93A, Noida", "Sector 93A, Expressway, Noida", P("eldeco-sylvan-view", "hero.webp"),
+        "Eldeco Sylvan View, Sector 93A, Expressway, Noida",
+        "4 BHK alternative in Noida: completed Sylvan View 3–4 BHK duplex penthouses, subject to resale availability.",
+        "/projects/eldeco-sylvan-view.html", null, FEATS_GROWTH),
+    ],
+    priceTitle: "4 BHK Alternative Price Overview",
+    priceBody: (
+      <>There is no 5 BHK price list to quote — the table below covers the <strong>4 BHK alternatives</strong> only, all priced on request.</>
+    ),
+    priceFeats: [["pin", "Noida & Greater Noida"], ["building", "4 BHK Alternatives Only"], ["sofa", "Largest Eldeco Homes"], ["coins", "Price on Request"]],
+    priceTableTitle: "4 BHK Alternatives – Price Overview",
+    priceRows: [
+      ["Omicron 1A, Greater Noida (4 BHK Alternative)", "New Launch", true, "3 & 4 BHK"],
+      ["Sigma 3, Greater Noida (4 BHK Alternative)", "New Launch", true, "3 & 4 BHK"],
+      ["Sector 12, Greater Noida (4 BHK Alternative)", "Ongoing Project", true, "3 & 4 BHK"],
+      ["Sector 119 & 93A, Noida (4 BHK Alternative)", "Completed", true, "Up to 4 BHK"],
+    ],
+    priceNote: <>Prices and availability are subject to change. For a <strong>5 BHK requirement</strong>, or the latest 4 BHK alternative details, connect with our team.</>,
+    ready: {
+      img: P("eldeco-7-peaks-residences", "gallery-2.webp"),
+      alt: "Lagoon-style pool and greens at Eldeco 7 Peaks Residences, Greater Noida",
+      title: "Share Your 5 BHK Requirement",
+      body: "Tell us your preferred location and budget — we will inform you if Eldeco announces a 5 BHK launch, and meanwhile share the best 4 BHK options.",
+      btn: "Check Availability →",
+    },
+    faqSub: "Get answers to common queries about Eldeco 5 BHK flats in Noida and the 4 BHK alternatives on this page.",
+    faqs: [
+      {
+        q: "Does Eldeco offer 5 BHK flats in Noida?",
+        a: "No. No Eldeco project on our list currently offers a 5 BHK configuration — in Noida, Greater Noida or on the Yamuna Expressway. The largest Eldeco homes available are 4 BHK.",
+      },
+      {
+        q: "Which are the nearest Eldeco alternatives to a 5 BHK flat?",
+        a: "Eldeco's 4 BHK options: new launches 7 Peaks Residences in Omicron 1A and Quintessence in Sigma 3, ongoing La Vida Bella in Sector 12, Greater Noida, and completed Aamantran in Sector 119 and Sylvan View duplex penthouses in Sector 93A, Noida.",
+      },
+      {
+        q: "What is the price of these 4 BHK alternatives?",
+        a: "Prices for all 4 BHK alternatives on this page are on request. For the latest price, floor plans and availability, get in touch with our team on 8799756026.",
+      },
+      {
+        q: "How will I know if Eldeco launches a 5 BHK project?",
+        a: "Share your requirement through the enquiry form on this page or on call/WhatsApp at 8799756026, and we will inform you as soon as a 5 BHK Eldeco launch is announced.",
+      },
+      {
+        q: "What are the key things to check before buying a large home in Noida?",
+        a: "Check the project's RERA registration at up-rera.in, carpet area, total cost including stamp duty and registration, possession or occupancy status, maintenance charges and connectivity to metro, schools and hospitals.",
+      },
+    ],
+    formProject: "5 BHK Flats in Noida",
+    enquireSlug: "eldeco-7-peaks-residences",
+    ctaTitle: "Tell Us Your 5 BHK Requirement",
+    ctaBody: "Share your preferred location and budget — we will inform you of any 5 BHK Eldeco launch and meanwhile share the nearest 4 BHK options.",
+    ctaImg: P("eldeco-quintessence", "gallery-3.webp"),
+    ctaAlt: "Eldeco Quintessence, Sigma 3, Greater Noida — a 4 BHK alternative",
+  }),
+
   "commercial-projects": cfg({
     city: "Noida, Greater Noida & Yamuna Expressway",
     areaHref: "/projects.html",

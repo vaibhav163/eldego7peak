@@ -339,6 +339,25 @@ export const LANDING_PAGES = [
     altHeading: "Also Worth a Look — Ongoing Eldeco Projects",
   },
   {
+    slug: "5-bhk-flats-in-noida",
+    label: "5 BHK Flats in Noida",
+    h1: "5 BHK Flats in Noida  ",
+    title:
+      "5 BHK Flats in Noida   — Latest Status & Nearest 4 BHK Options |  ",
+    desc: "Looking for an Eldeco 5 BHK flat in Noida? No Eldeco project currently offers a 5 BHK configuration — see the nearest 4 BHK options in Noida and Greater Noida. Price on request; enquire on WhatsApp.",
+    lead: "An honest status update on Eldeco 5 BHK flats in Noida — and the nearest large-home alternatives.",
+    matches: () => pick((p) => inArea("Noida")(p) && hasBhk(5)(p)),
+    matchHeading: "Eldeco Projects in Noida with 5 BHK Flats",
+    emptyText:
+      "No Eldeco project currently offers a 5 BHK configuration — not in Noida, Greater Noida or on the Yamuna Expressway. The largest Eldeco homes on our list are 4 BHK: new launch and ongoing options in Greater Noida, and completed options in Noida Sector 119 and Sector 93A, all listed below. Call or WhatsApp 8799756026 and we will inform you if a 5 BHK Eldeco launch is announced.",
+    intro: () =>
+      `<p>Many buyers ask us for an <strong>Eldeco 5 BHK flat in Noida</strong>. To be straightforward: <strong>no Eldeco project on our list offers a 5 BHK configuration at the moment</strong> — in Noida, Greater Noida or on the Yamuna Expressway. Rather than fill this page with unrelated projects, we have listed the nearest real large-home alternatives below: Eldeco's 4 BHK new launch and ongoing projects in Greater Noida, and its completed 4 BHK projects in Noida.</p>` +
+      `<p>Prices for all of these are on request. Call or WhatsApp <strong>8799756026</strong> for prices, floor plans and site visits, or to be notified if Eldeco announces a 5 BHK launch.</p>`,
+    alternatives: () =>
+      pick((p) => hasBhk(4)(p) && (isLive(p) || inArea("Noida")(p))),
+    altHeading: "Nearest Alternatives — Eldeco 4 BHK Options in Greater Noida & Noida",
+  },
+  {
     slug: "commercial-projects",
     label: "Commercial Projects",
     h1: "Eldeco Commercial Projects",
