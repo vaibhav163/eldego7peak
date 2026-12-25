@@ -84,7 +84,10 @@ for p in PROJECTS:
             "resale": section_parts(r'<section id="resale".*?</section>'),
         }
     projects.append({
-        "slug": p["slug"], "name": p["name"], "area": p["area"],
+        "slug": p["slug"], "name": p["name"],
+        **({"seoTitle": p["seo_title"]} if p.get("seo_title") else {}),
+        **({"seoDesc": p["seo_desc"]} if p.get("seo_desc") else {}),
+        "area": p["area"],
         "location": p["location"], "config": p["config"], "status": p["status"],
         "rera": p["rera"], "launch": p["launch"], "official": p["official"],
         "overview": p["overview"], "amenities": p["amenities"],

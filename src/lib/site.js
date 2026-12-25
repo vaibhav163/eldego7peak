@@ -42,12 +42,14 @@ export function firstRera(rera) {
 
 // ---- Improved project-page SEO (name + location targeting) ----
 export function projectTitle(p) {
+  if (p.seoTitle) return p.seoTitle;
   const withConfig = `${p.name} ${p.location} | ${p.config} — Price on Request`;
   if (withConfig.length <= 78) return withConfig;
   return `${p.name} ${p.location} | Price on Request`;
 }
 
 export function projectDesc(p) {
+  if (p.seoDesc) return p.seoDesc;
   const rera = firstRera(p.rera);
   return (
     `Explore ${p.name} at ${p.location} — ${p.config} .

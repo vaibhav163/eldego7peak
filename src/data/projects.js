@@ -319,6 +319,8 @@ export const PROJECTS = [
  {
   "slug": "eldeco-quintessence",
   "name": "Eldeco Quintessence",
+  "seoTitle": "Eldeco Sigma 3: Eldeco Quintessence New Launch 2027 | Eldecogrp",
+  "seoDesc": "Explore Eldeco Sigma 3 (Eldeco Quintessence) New Launch 2027 in Greater Noida. Check luxury 3 & 4 BHK flats, prices, RERA updates and booking at Eldecogrp.",
   "area": "Greater Noida",
   "location": "Sigma 3, Greater Noida",
   "config": "3 & 4 BHK Apartments",
