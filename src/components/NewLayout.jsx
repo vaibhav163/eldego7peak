@@ -262,6 +262,12 @@ export function NewFooter({ hidePopup = false }) {
                 <li><a href="/4-bhk-flats-in-greater-noida.html">4 BHK Flats in Greater Noida</a></li>
                 <li><a href="/5-bhk-flats-in-noida.html">5 BHK Flats in Noida</a></li>
                 <li><a href="/residential-projects-in-noida.html">Residential Projects in Noida</a></li>
+                <li><a href="/2-bhk-flats.html">2 BHK Flats</a></li>
+                <li><a href="/3-bhk-flats.html">3 BHK Flats</a></li>
+                <li><a href="/4-bhk-flats.html">4 BHK Flats</a></li>
+                <li><a href="/5-bhk-flats.html">5 BHK Flats</a></li>
+                <li><a href="/residential-projects.html">Residential Projects</a></li>
+                <li><a href="/eldeco-commercial-projects.html">Commercial Projects</a></li>
               </ul>
             </div>
           </div>

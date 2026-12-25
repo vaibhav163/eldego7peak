@@ -375,6 +375,123 @@ export const LANDING_PAGES = [
     alternatives: () => pick(isLive),
     altHeading: "Residential Alternatives — Eldeco Ongoing & New Launch Projects",
   },
+  // ---- Plain site-wide pages (added 2026-12-25 at the owner's request) ----
+  // Plain names with no location framing; each filters the full 23-project
+  // inventory across Noida, Greater Noida and Yamuna Expressway. The older
+  // location-specific pages above are untouched.
+  {
+    slug: "2-bhk-flats",
+    label: "2 BHK Flats",
+    h1: "2 BHK Flats",
+    title: "2 BHK Flats — Eldeco Projects, Ongoing & Completed Options |  ",
+    desc: "Eldeco 2 BHK flats — 7 projects with a 2 BHK option, ongoing Live By The Greens plus completed options. Price on request; enquire on WhatsApp.",
+    lead: "Every Eldeco project that offers a 2 BHK configuration — ongoing first, then completed.",
+    matches: () => pick(hasBhk(2)),
+    matchHeading: "Eldeco Projects with 2 BHK Flats",
+    intro: (m) => {
+      const live = m.filter(isLive).length;
+      return (
+        `<p>There are <strong>${m.length} Eldeco projects with a 2 BHK option</strong> on our list. Of these, <strong>${live} is ongoing</strong> — Live By The Greens (2 &amp; 3 BR) — and the remaining ${m.length - live} are completed projects, where 2 BHK units may be available in resale or ready-to-move inventory. Each card below shows the project status and location clearly.</p>` +
+        `<p>Prices are on request and availability in completed projects changes often — call or WhatsApp <strong>8799756026</strong> to check current 2 BHK availability and price before planning a visit.</p>`
+      );
+    },
+    alternatives: () => pick((p) => isLive(p) && !hasBhk(2)(p)),
+    altHeading: "Also Worth a Look — Eldeco Ongoing & New Launch Projects",
+  },
+  {
+    slug: "3-bhk-flats",
+    label: "3 BHK Flats",
+    h1: "3 BHK Flats",
+    title: "3 BHK Flats — Eldeco New Launch, Ongoing & Completed Options |  ",
+    desc: "Eldeco 3 BHK flats — 14 projects with a 3 BHK option, including new launches 7 Peaks Residences and Quintessence. Price on request; enquire on WhatsApp.",
+    lead: "Every Eldeco project that offers a 3 BHK configuration — new launch first, then ongoing and completed.",
+    matches: () => pick(hasBhk(3)),
+    matchHeading: "Eldeco Projects with 3 BHK Flats",
+    intro: (m) => {
+      const nl = m.filter(isNewLaunch).length;
+      const live = m.filter(isLive).length;
+      return (
+        `<p>There are <strong>${m.length} Eldeco projects with a 3 BHK option</strong> on our list. <strong>${nl} are new launches</strong> and <strong>${live - nl} are ongoing</strong>; the remaining ${m.length - live} are completed projects, where 3 BHK units may be available in resale or ready-to-move inventory. Each card below shows the project status and location clearly.</p>` +
+        `<p>Prices are on request — call or WhatsApp <strong>8799756026</strong> for the latest 3 BHK price, floor plans, payment plan and a site visit.</p>`
+      );
+    },
+    alternatives: null,
+    altHeading: null,
+  },
+  {
+    slug: "4-bhk-flats",
+    label: "4 BHK Flats",
+    h1: "4 BHK Flats",
+    title: "4 BHK Flats — Eldeco New Launch, Ongoing & Completed Options |  ",
+    desc: "Eldeco 4 BHK flats — 5 projects with a 4 BHK option, including new launches 7 Peaks Residences and Quintessence. Price on request; enquire on WhatsApp.",
+    lead: "Every Eldeco project that offers a 4 BHK configuration — new launch first, then ongoing and completed.",
+    matches: () => pick(hasBhk(4)),
+    matchHeading: "Eldeco Projects with 4 BHK Flats",
+    intro: (m) => {
+      const nl = m.filter(isNewLaunch).length;
+      const live = m.filter(isLive).length;
+      return (
+        `<p>There are <strong>${m.length} Eldeco projects with a 4 BHK option</strong> on our list. <strong>${nl} are new launches</strong> — 7 Peaks Residences and Quintessence — <strong>${live - nl} is ongoing</strong> (La Vida Bella), and the remaining ${m.length - live} are completed projects, where 4 BHK units may be available in resale or ready-to-move inventory.</p>` +
+        `<p>Prices are on request — call or WhatsApp <strong>8799756026</strong> for the latest 4 BHK price, floor plans, payment plan and a site visit.</p>`
+      );
+    },
+    alternatives: () => pick((p) => isLive(p) && !hasBhk(4)(p)),
+    altHeading: "Also Worth a Look — Eldeco Ongoing & New Launch Projects",
+  },
+  {
+    slug: "5-bhk-flats",
+    label: "5 BHK Flats",
+    h1: "5 BHK Flats",
+    title: "5 BHK Flats — Latest Status & Nearest 4 BHK Options |  ",
+    desc: "Looking for an Eldeco 5 BHK flat? No Eldeco project currently offers a 5 BHK configuration — see the nearest 4 BHK options. Price on request; enquire on WhatsApp.",
+    lead: "An honest status update on Eldeco 5 BHK flats — and the nearest large-home alternatives.",
+    matches: () => pick(hasBhk(5)),
+    matchHeading: "Eldeco Projects with 5 BHK Flats",
+    emptyText:
+      "No Eldeco project currently offers a 5 BHK configuration. The largest Eldeco homes on our list are 4 BHK — new launch and ongoing options plus completed options, all listed below. Call or WhatsApp 8799756026 and we will inform you if a 5 BHK Eldeco launch is announced.",
+    intro: () =>
+      `<p>Many buyers ask us for an <strong>Eldeco 5 BHK flat</strong>. To be straightforward: <strong>no Eldeco project on our list offers a 5 BHK configuration at the moment.</strong> Rather than fill this page with unrelated projects, we have listed the nearest real large-home alternatives below — Eldeco's 4 BHK new launch, ongoing and completed projects.</p>` +
+      `<p>Prices for all of these are on request. Call or WhatsApp <strong>8799756026</strong> for prices, floor plans and site visits, or to be notified if Eldeco announces a 5 BHK launch.</p>`,
+    alternatives: () => pick(hasBhk(4)),
+    altHeading: "Nearest Alternatives — Eldeco 4 BHK Options",
+  },
+  {
+    slug: "residential-projects",
+    label: "Residential Projects",
+    h1: "Residential Projects",
+    title: "Residential Projects — All 23 Eldeco Projects |  ",
+    desc: "All 23 Eldeco residential projects — new launch, ongoing and completed homes. RERA details where officially published, price on request; enquire on WhatsApp.",
+    lead: "All 23 Eldeco Group residential projects — new launch and ongoing first, then completed.",
+    matches: () => pick(isResidential),
+    matchHeading: "All Eldeco Residential Projects",
+    intro: (m) => {
+      const nl = m.filter(isNewLaunch).length;
+      const live = m.filter(isLive).length;
+      return (
+        `<p>Eldeco Group has <strong>${m.length} residential projects</strong> on our list. <strong>${nl} are new launches</strong>, <strong>${live - nl} are ongoing</strong>, and the other ${m.length - live} are completed residential projects, covering studio apartments to duplex penthouses. Each card below shows the project status and location clearly.</p>` +
+        `<p>Every project below links to its detail page with configuration, amenities and location advantages. Prices are on request — call or WhatsApp <strong>8799756026</strong> for price, availability and site visits.</p>`
+      );
+    },
+    alternatives: null,
+    altHeading: null,
+  },
+  {
+    slug: "eldeco-commercial-projects",
+    label: "Commercial Projects",
+    h1: "Commercial Projects",
+    title: "Commercial Projects — Latest Status & Residential Alternatives |  ",
+    desc: "Eldeco commercial projects — we currently have no commercial project listed. Call or WhatsApp 8799756026 for commercial requirements, or explore Eldeco residential options.",
+    lead: "An honest update on Eldeco commercial projects.",
+    matches: () => pick(isCommercial),
+    matchHeading: "Eldeco Commercial Projects",
+    emptyText:
+      "We currently have no Eldeco commercial project listed. All 23 Eldeco projects on this website are residential. If you have a commercial requirement — shop, office or showroom space — call or WhatsApp 8799756026 and we will check what is available and get back to you. The residential options below are listed only as alternatives in case they are useful.",
+    intro: () =>
+      `<p>Buyers regularly ask us about <strong>Eldeco commercial projects</strong> — shops, offices and showroom space. To be straightforward: <strong>we do not have any Eldeco commercial project on our list at the moment.</strong> Every Eldeco project featured on this website is residential, and we would rather tell you that plainly than fill this page with unrelated listings.</p>` +
+      `<p>If you share your commercial requirement with us on call or WhatsApp at <strong>8799756026</strong> — location, size and budget — we will check current availability and inform you. Meanwhile, Eldeco's ongoing and new-launch residential projects are listed below.</p>`,
+    alternatives: () => pick(isLive),
+    altHeading: "Residential Alternatives — Eldeco Ongoing & New Launch Projects",
+  },
 ];
 
 export const landingBySlug = Object.fromEntries(LANDING_PAGES.map((p) => [p.slug, p]));

@@ -888,6 +888,11 @@ export default function LandingPage({ page }) {
   return (
     <div className="nd">
       <style>{ND_CSS}</style>
+      {/* Generic-template hero sits on a dark photo overlay (style.css
+          .hero), so its heading/lead must be light — ND_CSS heading colour
+          is dark green for light backgrounds. Only pages without a design
+          config reach this branch; designed pages are unaffected. */}
+      <style>{`.nd .hero h1{color:#fff;font-size:3rem;line-height:1.15;margin:16px 0 0}.nd .hero .lead{color:#eef6e9;font-size:1.12rem;line-height:1.65;max-width:820px}@media(max-width:640px){.nd .hero h1{font-size:2.3rem}}`}</style>
       <NewHeader />
       <main>
         <section className="hero">
