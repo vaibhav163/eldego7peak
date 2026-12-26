@@ -15,7 +15,7 @@ const bySlug = Object.fromEntries(PROJECTS.map((p) => [p.slug, p]));
 const wa = (t) => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 const LG_IMG = "/assets/images/live-greens";
 const isLG = (p) => p.slug === "eldeco-live-by-the-greens";
-const isCompleted = (p) => p.status === "Completed";
+const isCompleted = (p) => p.status === "Completed"; const QUINT_KW = [["official Eldeco Quintessence website", null], ["Eldeco Quintessence", null], ["Sigma 3, Greater Noida", "/areas/greater-noida.html"], ["3 BHK & 4 BHK Apartments", "#floorplans"], ["new launch", "/eldeco-new-launch-projects-in-greater-noida.html"], ["Eldeco Group", "/projects.html"], ["price on request", "#price"], ["RERA registration", "#faq"], ["floor plans", null], ["amenities", "#amenities"], ["location advantages", "#location"], ["booking", null]]; function richQuint(p, text) { if (p.slug !== "eldeco-quintessence" || !text) return text; let parts = [text]; QUINT_KW.forEach(([phrase, href], ki) => { const out = []; let done = false; parts.forEach((part, pi) => { if (done || typeof part !== "string") { out.push(part); return; } const i = part.indexOf(phrase); if (i < 0) { out.push(part); return; } done = true; if (i > 0) out.push(part.slice(0, i)); const bold = <strong key={ki + "-" + pi}>{phrase}</strong>; out.push(href ? <a key={ki + "a-" + pi} href={href}>{bold}</a> : bold); const rest = part.slice(i + phrase.length); if (rest) out.push(rest); }); parts = out; }); return parts; }
 
 const EXTRA_CSS = `
 .lg-amen-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;justify-content:center}
@@ -299,7 +299,7 @@ export default function ProjectTemplate({ p }) {
             </>
           ) : (
             <>
-              <p>{p.overview}</p>
+              <p>{richQuint(p, p.overview)}</p>
               {overviewExtra.map((t, i) => <p key={i}>{t}</p>)}
               {!overviewExtra.length ? <p>Review the available {options.join(" / ")} layouts, current pricing and {done ? "resale availability" : "possession schedule"} before shortlisting your home at {p.name}.</p> : null}
             </>
