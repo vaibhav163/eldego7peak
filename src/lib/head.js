@@ -16,7 +16,7 @@ export function buildHead({ title, desc, path, ogImage, robots, lds = [], projec
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' +
     '<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">' +
     (projectFonts ? '<link rel="stylesheet" href="/css/project.css">' : "");
-  return `<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  return `<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="msvalidate.01" content="1ABEC8830A4E003DAEB569093B74FE1F" />
   <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SQVEVCLS63"></script>
 <script>
