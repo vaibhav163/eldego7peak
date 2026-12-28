@@ -63,7 +63,7 @@ export const PROJECTS = [
   "faqs": [
    {
     "q": "What is the price of Eldeco Live By The Greens?",
-    "a": "The price of Eldeco Live By The Greens (Sector 150, Noida) is on request. Call or WhatsApp us on +91 8799756026 to get the current price, payment plan and available units for the 2 & 3 BR Apartments residences."
+    "a": "The price of Eldeco Live By The Greens (Sector 150, Noida) is on request. Call or WhatsApp us on +91  9716007900 to get the current price, payment plan and available units for the 2 & 3 BR Apartments residences."
    },
    {
     "q": "What is the RERA registration number of Eldeco Live By The Greens?",
@@ -75,7 +75,7 @@ export const PROJECTS = [
    },
    {
     "q": "What configurations are available at Eldeco Live By The Greens?",
-    "a": "Eldeco Live By The Greens offers 2 & 3 BR Apartments. The project status is Ongoing. Message us on WhatsApp at +91 8799756026 for floor plans and current availability."
+    "a": "Eldeco Live By The Greens offers 2 & 3 BR Apartments. The project status is Ongoing. Message us on WhatsApp at +91  9716007900 for floor plans and current availability."
    },
    {
     "q": "What amenities does Eldeco Live By The Greens offer?",
@@ -83,7 +83,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I book a site visit for Eldeco Live By The Greens?",
-    "a": "Call or WhatsApp +91 8799756026 and our team will arrange and accompany your site visit to Eldeco Live By The Greens, Sector 150, Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
+    "a": "Call or WhatsApp +91  9716007900 and our team will arrange and accompany your site visit to Eldeco Live By The Greens, Sector 150, Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
    }
   ],
   "related": [
@@ -175,7 +175,7 @@ export const PROJECTS = [
   "faqs": [
    {
     "q": "What is the price of Eldeco La Vida Bella?",
-    "a": "The price of Eldeco La Vida Bella (Sector 12, Greater Noida) is on request. Call or WhatsApp us on +91 8799756026 to get the current price, payment plan and available units for the 3 & 4 BR Premium Residences residences."
+    "a": "The price of Eldeco La Vida Bella (Sector 12, Greater Noida) is on request. Call or WhatsApp us on +91  9716007900 to get the current price, payment plan and available units for the 3 & 4 BR Premium Residences residences."
    },
    {
     "q": "What is the RERA registration number of Eldeco La Vida Bella?",
@@ -187,7 +187,7 @@ export const PROJECTS = [
    },
    {
     "q": "What configurations are available at Eldeco La Vida Bella?",
-    "a": "Eldeco La Vida Bella offers 3 & 4 BR Premium Residences. The project status is Ongoing. Message us on WhatsApp at +91 8799756026 for floor plans and current availability."
+    "a": "Eldeco La Vida Bella offers 3 & 4 BR Premium Residences. The project status is Ongoing. Message us on WhatsApp at +91  9716007900 for floor plans and current availability."
    },
    {
     "q": "What amenities does Eldeco La Vida Bella offer?",
@@ -195,7 +195,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I book a site visit for Eldeco La Vida Bella?",
-    "a": "Call or WhatsApp +91 8799756026 and our team will arrange and accompany your site visit to Eldeco La Vida Bella, Sector 12, Greater Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
+    "a": "Call or WhatsApp +91  9716007900 and our team will arrange and accompany your site visit to Eldeco La Vida Bella, Sector 12, Greater Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
    }
   ],
   "related": [
@@ -282,7 +282,7 @@ export const PROJECTS = [
   "faqs": [
    {
     "q": "What is the price of Eldeco 7 Peaks Residences?",
-    "a": "The price of Eldeco 7 Peaks Residences (Omicron 1A, Greater Noida) is on request. Call or WhatsApp us on +91 8799756026 to get the current price, payment plan and available units for the 3 & 4 BR Oxy-rich Residences residences."
+    "a": "The price of Eldeco 7 Peaks Residences (Omicron 1A, Greater Noida) is on request. Call or WhatsApp us on +91  9716007900 to get the current price, payment plan and available units for the 3 & 4 BR Oxy-rich Residences residences."
    },
    {
     "q": "What is the RERA registration number of Eldeco 7 Peaks Residences?",
@@ -294,7 +294,7 @@ export const PROJECTS = [
    },
    {
     "q": "What configurations are available at Eldeco 7 Peaks Residences?",
-    "a": "Eldeco 7 Peaks Residences offers 3 & 4 BR Oxy-rich Residences. The project status is New Launch. Message us on WhatsApp at +91 8799756026 for floor plans and current availability."
+    "a": "Eldeco 7 Peaks Residences offers 3 & 4 BR Oxy-rich Residences. The project status is New Launch. Message us on WhatsApp at +91  9716007900 for floor plans and current availability."
    },
    {
     "q": "What amenities does Eldeco 7 Peaks Residences offer?",
@@ -302,7 +302,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I book a site visit for Eldeco 7 Peaks Residences?",
-    "a": "Call or WhatsApp +91 8799756026 and our team will arrange and accompany your site visit to Eldeco 7 Peaks Residences, Omicron 1A, Greater Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
+    "a": "Call or WhatsApp +91  9716007900 and our team will arrange and accompany your site visit to Eldeco 7 Peaks Residences, Omicron 1A, Greater Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
    }
   ],
   "related": [
@@ -380,11 +380,11 @@ export const PROJECTS = [
   "faqs": [
    {
     "q": "What is the price of Eldeco Quintessence?",
-    "a": "The price of Eldeco Quintessence (Sigma 3, Greater Noida) is on request — no price is published on the official Eldeco Group project page yet. Call or WhatsApp us on +91 8799756026 to get the latest price, payment plan and availability for the 3 & 4 BHK Apartments."
+    "a": "The price of Eldeco Quintessence (Sigma 3, Greater Noida) is on request — no price is published on the official Eldeco Group project page yet. Call or WhatsApp us on +91  9716007900 to get the latest price, payment plan and availability for the 3 & 4 BHK Apartments."
    },
    {
     "q": "What is the RERA registration number of Eldeco Quintessence?",
-    "a": "No RERA registration number is published on the official Eldeco Group project page for Eldeco Quintessence yet. Please verify the latest registration status at up-rera.in before booking, or call or WhatsApp us on +91 8799756026 for the current update."
+    "a": "No RERA registration number is published on the official Eldeco Group project page for Eldeco Quintessence yet. Please verify the latest registration status at up-rera.in before booking, or call or WhatsApp us on +91  9716007900 for the current update."
    },
    {
     "q": "Where is Eldeco Quintessence located and how well connected is it?",
@@ -469,7 +469,7 @@ export const PROJECTS = [
   "faqs": [
    {
     "q": "What is the price of Eldeco Echoes Of Eden?",
-    "a": "The price of Eldeco Echoes Of Eden (Sector 22D, Yamuna Expressway, Greater Noida) is on request. Call or WhatsApp us on +91 8799756026 to get the current price, payment plan and available units for the 3 BR VRV Air Conditioned Homes residences."
+    "a": "The price of Eldeco Echoes Of Eden (Sector 22D, Yamuna Expressway, Greater Noida) is on request. Call or WhatsApp us on +91  9716007900 to get the current price, payment plan and available units for the 3 BR VRV Air Conditioned Homes residences."
    },
    {
     "q": "What is the RERA registration number of Eldeco Echoes Of Eden?",
@@ -481,7 +481,7 @@ export const PROJECTS = [
    },
    {
     "q": "What configurations are available at Eldeco Echoes Of Eden?",
-    "a": "Eldeco Echoes Of Eden offers 3 BR VRV Air Conditioned Homes. The project status is New Launch. Message us on WhatsApp at +91 8799756026 for floor plans and current availability."
+    "a": "Eldeco Echoes Of Eden offers 3 BR VRV Air Conditioned Homes. The project status is New Launch. Message us on WhatsApp at +91  9716007900 for floor plans and current availability."
    },
    {
     "q": "What amenities does Eldeco Echoes Of Eden offer?",
@@ -489,7 +489,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I book a site visit for Eldeco Echoes Of Eden?",
-    "a": "Call or WhatsApp +91 8799756026 and our team will arrange and accompany your site visit to Eldeco Echoes Of Eden, Sector 22D, Yamuna Expressway, Greater Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
+    "a": "Call or WhatsApp +91  9716007900 and our team will arrange and accompany your site visit to Eldeco Echoes Of Eden, Sector 22D, Yamuna Expressway, Greater Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
    }
   ],
   "related": [
@@ -569,7 +569,7 @@ export const PROJECTS = [
   "faqs": [
    {
     "q": "What is the price of Eldeco Whispers Of Wonder?",
-    "a": "The price of Eldeco Whispers Of Wonder (Sector 22D, Yamuna Expressway, Greater Noida) is on request. Call or WhatsApp us on +91 8799756026 to get the current price, payment plan and available units for the 3 BR VRV Air Conditioned Homes residences."
+    "a": "The price of Eldeco Whispers Of Wonder (Sector 22D, Yamuna Expressway, Greater Noida) is on request. Call or WhatsApp us on +91  9716007900 to get the current price, payment plan and available units for the 3 BR VRV Air Conditioned Homes residences."
    },
    {
     "q": "What is the RERA registration number of Eldeco Whispers Of Wonder?",
@@ -581,7 +581,7 @@ export const PROJECTS = [
    },
    {
     "q": "What configurations are available at Eldeco Whispers Of Wonder?",
-    "a": "Eldeco Whispers Of Wonder offers 3 BR VRV Air Conditioned Homes. The project status is New Launch. Message us on WhatsApp at +91 8799756026 for floor plans and current availability."
+    "a": "Eldeco Whispers Of Wonder offers 3 BR VRV Air Conditioned Homes. The project status is New Launch. Message us on WhatsApp at +91  9716007900 for floor plans and current availability."
    },
    {
     "q": "What amenities does Eldeco Whispers Of Wonder offer?",
@@ -589,7 +589,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I book a site visit for Eldeco Whispers Of Wonder?",
-    "a": "Call or WhatsApp +91 8799756026 and our team will arrange and accompany your site visit to Eldeco Whispers Of Wonder, Sector 22D, Yamuna Expressway, Greater Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
+    "a": "Call or WhatsApp +91  9716007900 and our team will arrange and accompany your site visit to Eldeco Whispers Of Wonder, Sector 22D, Yamuna Expressway, Greater Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
    }
   ],
   "related": [
@@ -657,7 +657,7 @@ export const PROJECTS = [
   "faqs": [
    {
     "q": "What is the price of Eldeco Ballads Of Bliss?",
-    "a": "The price of Eldeco Ballads Of Bliss (Sector 22D, Yamuna Expressway, Greater Noida) is on request. Call or WhatsApp us on +91 8799756026 to get the current price, payment plan and available units for the 3 BR Air Conditioned Premium Residences residences."
+    "a": "The price of Eldeco Ballads Of Bliss (Sector 22D, Yamuna Expressway, Greater Noida) is on request. Call or WhatsApp us on +91  9716007900 to get the current price, payment plan and available units for the 3 BR Air Conditioned Premium Residences residences."
    },
    {
     "q": "What is the RERA registration number of Eldeco Ballads Of Bliss?",
@@ -669,7 +669,7 @@ export const PROJECTS = [
    },
    {
     "q": "What configurations are available at Eldeco Ballads Of Bliss?",
-    "a": "Eldeco Ballads Of Bliss offers 3 BR Air Conditioned Premium Residences. The project status is New Launch. Message us on WhatsApp at +91 8799756026 for floor plans and current availability."
+    "a": "Eldeco Ballads Of Bliss offers 3 BR Air Conditioned Premium Residences. The project status is New Launch. Message us on WhatsApp at +91  9716007900 for floor plans and current availability."
    },
    {
     "q": "What amenities does Eldeco Ballads Of Bliss offer?",
@@ -677,7 +677,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I book a site visit for Eldeco Ballads Of Bliss?",
-    "a": "Call or WhatsApp +91 8799756026 and our team will arrange and accompany your site visit to Eldeco Ballads Of Bliss, Sector 22D, Yamuna Expressway, Greater Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
+    "a": "Call or WhatsApp +91  9716007900 and our team will arrange and accompany your site visit to Eldeco Ballads Of Bliss, Sector 22D, Yamuna Expressway, Greater Noida. You can also enquire through the form on this page — enquiries are answered on WhatsApp."
    }
   ],
   "related": [
@@ -712,7 +712,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Aamantran?",
-    "a": "The price in Eldeco Aamantran is on request — resale prices depend on the specific unit, its configuration (2–4 BR Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Aamantran is on request — resale prices depend on the specific unit, its configuration (2–4 BR Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Aamantran located?",
@@ -720,7 +720,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Aamantran or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (2–4 BR Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (2–4 BR Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -773,7 +773,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Edge?",
-    "a": "The price in Eldeco Edge is on request — resale prices depend on the specific unit, its configuration (1–2 BR Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Edge is on request — resale prices depend on the specific unit, its configuration (1–2 BR Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Edge located?",
@@ -781,7 +781,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Edge or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (1–2 BR Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (1–2 BR Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -834,7 +834,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Inspire?",
-    "a": "The price in Eldeco Inspire is on request — resale prices depend on the specific unit, its configuration (2–3 BR + Study Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Inspire is on request — resale prices depend on the specific unit, its configuration (2–3 BR + Study Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Inspire located?",
@@ -842,7 +842,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Inspire or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (2–3 BR + Study Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (2–3 BR + Study Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -895,7 +895,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Magnolia Park?",
-    "a": "The price in Eldeco Magnolia Park is on request — resale prices depend on the specific unit, its configuration (Residential Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Magnolia Park is on request — resale prices depend on the specific unit, its configuration (Residential Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Magnolia Park located?",
@@ -903,7 +903,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Magnolia Park or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Residential Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Residential Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -956,7 +956,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco The Studio?",
-    "a": "The price in Eldeco The Studio is on request — resale prices depend on the specific unit, its configuration (Studio Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco The Studio is on request — resale prices depend on the specific unit, its configuration (Studio Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco The Studio located?",
@@ -964,7 +964,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco The Studio or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Studio Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Studio Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1017,7 +1017,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Sylvan View?",
-    "a": "The price in Eldeco Sylvan View is on request — resale prices depend on the specific unit, its configuration (3–4 BR Duplex Penthouses), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Sylvan View is on request — resale prices depend on the specific unit, its configuration (3–4 BR Duplex Penthouses), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Sylvan View located?",
@@ -1025,7 +1025,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Sylvan View or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (3–4 BR Duplex Penthouses) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (3–4 BR Duplex Penthouses) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1078,7 +1078,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Olympia?",
-    "a": "The price in Eldeco Olympia is on request — resale prices depend on the specific unit, its configuration (2–3 BR Luxury Apartments & Penthouses), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Olympia is on request — resale prices depend on the specific unit, its configuration (2–3 BR Luxury Apartments & Penthouses), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Olympia located?",
@@ -1086,7 +1086,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Olympia or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (2–3 BR Luxury Apartments & Penthouses) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (2–3 BR Luxury Apartments & Penthouses) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1139,7 +1139,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Utopia?",
-    "a": "The price in Eldeco Utopia is on request — resale prices depend on the specific unit, its configuration (Premium Residences), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Utopia is on request — resale prices depend on the specific unit, its configuration (Premium Residences), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Utopia located?",
@@ -1147,7 +1147,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Utopia or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Premium Residences) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Premium Residences) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1200,7 +1200,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco The Klasse?",
-    "a": "The price in Eldeco The Klasse is on request — resale prices depend on the specific unit, its configuration (Premium Residences), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco The Klasse is on request — resale prices depend on the specific unit, its configuration (Premium Residences), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco The Klasse located?",
@@ -1208,7 +1208,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco The Klasse or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Premium Residences) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Premium Residences) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1261,7 +1261,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Ananda?",
-    "a": "The price in Eldeco Ananda is on request — resale prices depend on the specific unit, its configuration (Premium Homes), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Ananda is on request — resale prices depend on the specific unit, its configuration (Premium Homes), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Ananda located?",
@@ -1269,7 +1269,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Ananda or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Premium Homes) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Premium Homes) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1322,7 +1322,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Mystic Greens?",
-    "a": "The price in Eldeco Mystic Greens is on request — resale prices depend on the specific unit, its configuration (2 & 3 BR Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Mystic Greens is on request — resale prices depend on the specific unit, its configuration (2 & 3 BR Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Mystic Greens located?",
@@ -1330,7 +1330,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Mystic Greens or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (2 & 3 BR Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (2 & 3 BR Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1380,7 +1380,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Golf View Apartments?",
-    "a": "The price in Eldeco Golf View Apartments is on request — resale prices depend on the specific unit, its configuration (Residential Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Golf View Apartments is on request — resale prices depend on the specific unit, its configuration (Residential Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Golf View Apartments located?",
@@ -1388,7 +1388,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Golf View Apartments or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Residential Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Residential Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1438,7 +1438,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco The Castle?",
-    "a": "The price in Eldeco The Castle is on request — resale prices depend on the specific unit, its configuration (3 BHK Residential Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco The Castle is on request — resale prices depend on the specific unit, its configuration (3 BHK Residential Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco The Castle located?",
@@ -1446,7 +1446,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco The Castle or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (3 BHK Residential Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (3 BHK Residential Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1496,7 +1496,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Riviera?",
-    "a": "The price in Eldeco Riviera is on request — resale prices depend on the specific unit, its configuration (2 & 3 BHK Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Riviera is on request — resale prices depend on the specific unit, its configuration (2 & 3 BHK Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Riviera located?",
@@ -1504,7 +1504,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Riviera or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (2 & 3 BHK Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (2 & 3 BHK Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1554,7 +1554,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Residency Greens?",
-    "a": "The price in Eldeco Residency Greens is on request — resale prices depend on the specific unit, its configuration (Residential Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Residency Greens is on request — resale prices depend on the specific unit, its configuration (Residential Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Residency Greens located?",
@@ -1562,7 +1562,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Residency Greens or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Residential Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Residential Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [
@@ -1612,7 +1612,7 @@ export const PROJECTS = [
    },
    {
     "q": "What is the price of a home in Eldeco Green Meadows?",
-    "a": "The price in Eldeco Green Meadows is on request — resale prices depend on the specific unit, its configuration (Residential Apartments), floor and furnishing. Call or WhatsApp us on +91 8799756026 to get the asking price for the units currently available."
+    "a": "The price in Eldeco Green Meadows is on request — resale prices depend on the specific unit, its configuration (Residential Apartments), floor and furnishing. Call or WhatsApp us on +91  9716007900 to get the asking price for the units currently available."
    },
    {
     "q": "Where is Eldeco Green Meadows located?",
@@ -1620,7 +1620,7 @@ export const PROJECTS = [
    },
    {
     "q": "How can I enquire about Eldeco Green Meadows or arrange a visit?",
-    "a": "Call us on +91 8799756026 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Residential Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
+    "a": "Call us on +91  9716007900 or use the WhatsApp button on this page. Tell us the configuration you are looking for (Residential Apartments) and whether you want to buy or rent, and we will confirm availability and schedule your visit."
    }
   ],
   "related": [

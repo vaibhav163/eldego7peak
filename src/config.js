@@ -2,10 +2,10 @@
 export const SITE_CONFIG = {
   siteName: "Eldeco Group Projects —  ",
   domain: "https://www.eldecogrp.com",
-  phoneDisplay: "+91 8799756026",
-  phone: "8799756026",
-  phoneIntl: "918799756026", // WhatsApp / tel number for ALL leads
-  whatsapp: "918799756026",
+  phoneDisplay: "+91  9716007900",
+  phone: " 9716007900",
+  phoneIntl: "91 9716007900", // WhatsApp / tel number for ALL leads
+  whatsapp: "91 9716007900",
   // EmailJS — enquiries are emailed via this service (fixed 2026-11-09).
   emailjs: {
     serviceId: "service_fkmfynb",

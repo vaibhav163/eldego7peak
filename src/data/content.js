@@ -32,7 +32,7 @@ export const CONTENT = {
      "url": "https://www.eldecogrp.com/",
      "logo": "https://www.eldecogrp.com/assets/images/logo/eldeco-logo.png",
      "image": "https://www.eldecogrp.com/assets/images/logo/eldeco-logo.png",
-     "telephone": "+91-8799756026",
+     "telephone": "+91- 9716007900",
      "areaServed": [
       "Noida",
       "Greater Noida",
@@ -195,7 +195,7 @@ export const CONTENT = {
    },
    {
     "q": "What is the price of Eldeco projects listed here?",
-    "a": "Prices for all projects on this site are on request, as the official Eldeco Group project pages do not publish prices. Call or WhatsApp +91 8799756026 to get the current price, payment plan and unit availability for any project."
+    "a": "Prices for all projects on this site are on request, as the official Eldeco Group project pages do not publish prices. Call or WhatsApp +91  9716007900 to get the current price, payment plan and unit availability for any project."
    },
    {
     "q": "Are these Eldeco projects RERA registered?",
@@ -203,7 +203,7 @@ export const CONTENT = {
    },
    {
     "q": "How can I book a site visit for an Eldeco project?",
-    "a": "Call or WhatsApp +91 8799756026 and our team will arrange and accompany your site visit to any Eldeco project in Noida, Greater Noida or on Yamuna Expressway. You can also send an enquiry from any project page — enquiries are answered on WhatsApp."
+    "a": "Call or WhatsApp +91  9716007900 and our team will arrange and accompany your site visit to any Eldeco project in Noida, Greater Noida or on Yamuna Expressway. You can also send an enquiry from any project page — enquiries are answered on WhatsApp."
    },
    {
     "q": "Is this the official Eldeco Group website?",
@@ -274,10 +274,10 @@ export const CONTENT = {
   "bodyHtml": "<p>The Eldeco Group has been a leading name in real estate development across North India since 1985, led by Eldeco Infrastructure and Properties Ltd. As published on the official Eldeco Group website, the group has delivered more than 200 projects spanning townships, high-rise condominiums, industrial estates, malls and office complexes, with 30+ projects in various stages of active execution and more than 30,000 satisfied customers.</p>\n<p>Eldeco's presence spans Lucknow, Noida, Greater Noida, Gurugram, Delhi and other North Indian cities. This website covers only Eldeco's projects in <strong>Noida, Greater Noida and along the Yamuna Expressway</strong>.</p>\n<h2>Design &amp; Credibility</h2>\n<p>Eldeco ensures unique and innovative designs for all its projects and avoids repetition in external design, so each completed project becomes a landmark in its local geography. The group follows strong processes, a company-wide ERP system and a robust MIS, with a high emphasis on transparency and conformance to statutory norms.</p>\n<h2>About This Website</h2>\n<p><strong>  — this is not the official Eldeco Group website.</strong> The official website is <a href=\"https://www.eldecogroup.com/\" target=\"_blank\" rel=\"noopener\">eldecogroup.com</a>. Project facts here are sourced from official project pages; please verify RERA details at <a href=\"https://www.up-rera.in/\" target=\"_blank\" rel=\"noopener\">up-rera.in</a>.</p>"
  },
  "contact": {
-  "title": "Contact Us | Eldeco Projects Noida — Call & WhatsApp 8799756026",
-  "desc": "Contact our team for Eldeco Group projects in Noida, Greater Noida & Yamuna Expressway. Call or WhatsApp +91 8799756026 for price, floor plans and site visits.",
+  "title": "Contact Us | Eldeco Projects Noida — Call & WhatsApp  9716007900",
+  "desc": "Contact our team for Eldeco Group projects in Noida, Greater Noida & Yamuna Expressway. Call or WhatsApp +91  9716007900 for price, floor plans and site visits.",
   "ogImage": "https://www.eldecogrp.com/assets/images/logo/eldeco-logo.png",
-  "preHtml": "<p>For price, floor plans, availability and site visits for any Eldeco Group project in Noida, Greater Noida or Yamuna Expressway:</p>\n<p>📞 <strong>Call:</strong> <a href=\"tel:+918799756026\">+91 8799756026</a><br>\n💬 <strong>WhatsApp:</strong> <a href=\"https://wa.me/918799756026\" target=\"_blank\" rel=\"noopener\">Chat on WhatsApp</a></p>\n",
+  "preHtml": "<p>For price, floor plans, availability and site visits for any Eldeco Group project in Noida, Greater Noida or Yamuna Expressway:</p>\n<p>📞 <strong>Call:</strong> <a href=\"tel:+91 9716007900\">+91  9716007900</a><br>\n💬 <strong>WhatsApp:</strong> <a href=\"https://wa.me/91 9716007900\" target=\"_blank\" rel=\"noopener\">Chat on WhatsApp</a></p>\n",
   "postHtml": "\n<p class=\"fine\">  — this is not the official Eldeco Group website.</p>"
  },
  "notFound": {

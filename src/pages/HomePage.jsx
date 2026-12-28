@@ -15,7 +15,7 @@ export const HOME_FAQS = [
   },
   {
     q: "What is the price of Eldeco flats in Noida?",
-    a: "Prices for all projects on this site are on request, as the official Eldeco Group project pages do not publish prices. Call or WhatsApp +91 8799756026 to get the current price, payment plan and unit availability for any project.",
+    a: "Prices for all projects on this site are on request, as the official Eldeco Group project pages do not publish prices. Call or WhatsApp +91  9716007900 to get the current price, payment plan and unit availability for any project.",
   },
   {
     q: "Which Eldeco projects offer 2, 3 and 4 BHK apartments?",
@@ -31,7 +31,7 @@ export const HOME_FAQS = [
   },
   {
     q: "How can I book a site visit?",
-    a: "Call or WhatsApp +91 8799756026, or send the enquiry form on this page, and our team will arrange and accompany your site visit to any Eldeco project in Noida, Greater Noida or on Yamuna Expressway.",
+    a: "Call or WhatsApp +91  9716007900, or send the enquiry form on this page, and our team will arrange and accompany your site visit to any Eldeco project in Noida, Greater Noida or on Yamuna Expressway.",
   },
   {
     q: "Is this the official Eldeco Group website?",

@@ -64,21 +64,21 @@ export function projectFaqs(p) {
       q: `How can I check the RERA registration details of ${p.name}?`,
       a: p.rera
         ? `${p.name} is registered with UP RERA as ${p.rera}. Please verify the registration and possession details independently at up-rera.in before booking.`
-        : `No RERA registration number is published for ${p.name} in the details available with us${isCompleted(p) ? " — it is a completed project" : " yet"}. Please verify the latest registration status at up-rera.in before booking, or call or WhatsApp +91 8799756026 for the current update.`,
+        : `No RERA registration number is published for ${p.name} in the details available with us${isCompleted(p) ? " — it is a completed project" : " yet"}. Please verify the latest registration status at up-rera.in before booking, or call or WhatsApp +91  9716007900 for the current update.`,
     });
   }
   if (!has(/floor plan|brochure/i)) {
     faqs.push({
       q: `How can I get the floor plans and brochure of ${p.name}?`,
-      a: `Use the Get Floor Plans on WhatsApp or Request Brochure buttons on this page, or call +91 8799756026 — available layouts and project documents for ${p.name} (${p.config}) are shared on enquiry.`,
+      a: `Use the Get Floor Plans on WhatsApp or Request Brochure buttons on this page, or call +91  9716007900 — available layouts and project documents for ${p.name} (${p.config}) are shared on enquiry.`,
     });
   }
   if (!has(/site visit|arrange a visit|book a/i)) {
     faqs.push({
       q: `How can I book a site visit to ${p.name}?`,
       a: isCompleted(p)
-        ? `Fill the Book Your Site Visit form on this page or call/WhatsApp +91 8799756026. ${p.name} is a completed project, so visits are arranged against resale or rental units currently available — availability is subject to confirmation.`
-        : `Fill the Book Your Site Visit form on this page with your preferred date, or call/WhatsApp +91 8799756026, and our team will arrange and accompany your visit to ${p.location}. Visit appointments and unit availability are subject to confirmation.`,
+        ? `Fill the Book Your Site Visit form on this page or call/WhatsApp +91  9716007900. ${p.name} is a completed project, so visits are arranged against resale or rental units currently available — availability is subject to confirmation.`
+        : `Fill the Book Your Site Visit form on this page with your preferred date, or call/WhatsApp +91  9716007900, and our team will arrange and accompany your visit to ${p.location}. Visit appointments and unit availability are subject to confirmation.`,
     });
   }
   return faqs;
@@ -243,7 +243,7 @@ export default function ProjectTemplate({ p }) {
       <style>{LG_CSS + EXTRA_CSS}</style>
       <header className="lg-head">
         <div className="wrap">
-          <a className="lg-logo" href="/"><b>  ELDECO</b><span> </span></a>
+          <a className="lg-logo" href="/"><b><img src="../../public/assets/images/logo/eldeco-logo.png" alt="Eldeco" /></b></a>
           <button className="lg-burger" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>☰</button>
           <nav className={`lg-nav${menu ? " open" : ""}`}>
             <a href="/">Home</a><a href="/projects.html">Projects</a>
@@ -269,7 +269,7 @@ export default function ProjectTemplate({ p }) {
               <a className="btn btn-solid" href="#enquire">Get Price Details</a>
               <a className="btn" href="#floorplans">View Floor Plans</a>
             </div>
-            <a className="lg-call" href={`tel:+91${PHONE}`}>📞 +91 87997 56026</a>
+            <a className="lg-call" href={`tel:+91${PHONE}`}>📞 +91  9716007900</a>
           </div>
           <div className="lg-hero-photo">
             <img src={isLG(p) ? `${LG_IMG}/hero.webp` : p.images.hero} alt={`${p.name}, ${p.location}${isLG(p) ? " — artistic impression" : " — official project image"}`} />
@@ -548,7 +548,7 @@ export default function ProjectTemplate({ p }) {
             <h3>Still Have Questions?</h3><div className="gold-rule" style={{ margin: "0 auto" }}></div>
             <p>Speak with our property advisory team for current prices, available units, floor plans and site visit assistance.</p>
             <a className="btn btn-gold" href={wa(`Hi, I have a question about ${p.name}, ${p.location}.`)} target="_blank" rel="noopener">Chat on WhatsApp</a>
-            <a className="btn btn-wa" href={`tel:+91${PHONE}`}>📞 Call +91 87997 56026</a>
+            <a className="btn btn-wa" href={`tel:+91${PHONE}`}>📞 Call +91  9716007900</a>
             <p className="fine">Independent property advisory</p>
           </div>
         </div>
@@ -595,7 +595,7 @@ export default function ProjectTemplate({ p }) {
               <div>{I.cal}<br />Schedule a Guided Site Visit</div>
             </div>
             <div className="lg-visit-btns">
-              <a className="btn btn-wa" href={`tel:+91${PHONE}`}>📞 Call +91 87997 56026</a>
+              <a className="btn btn-wa" href={`tel:+91${PHONE}`}>📞 Call +91  9716007900</a>
               <a className="btn btn-wa" href={wa(`Hi, I want to plan a site visit to ${p.name}, ${p.location}.`)} target="_blank" rel="noopener">Chat on WhatsApp</a>
             </div>
             <p className="fine">Independent property advisory</p>
@@ -612,7 +612,7 @@ export default function ProjectTemplate({ p }) {
         <div className="lg-cta">
           <div><h2>Looking for your next home?</h2><p>Get project details, pricing and site visit assistance.</p></div>
           <div className="lg-cta-btns">
-            <a className="btn btn-gold" href={`tel:+91${PHONE}`}>📞 Call +91 87997 56026</a>
+            <a className="btn btn-gold" href={`tel:+91${PHONE}`}>📞 Call +91  9716007900</a>
             <a className="btn btn-wa" href={wa(`Hi, I am interested in ${p.name}, ${p.location}. Please share details.`)} target="_blank" rel="noopener">WhatsApp Us</a>
           </div>
         </div>
@@ -620,7 +620,7 @@ export default function ProjectTemplate({ p }) {
           <div>
             <h3>  ELDECO</h3><div className="cp"> </div><div className="gold-rule"></div>
             <p>Explore Eldeco residential projects across Noida, Greater Noida and Yamuna Expressway.</p>
-            <p><strong>Call / WhatsApp: <a href={`tel:+91${PHONE}`}>+91 87997 56026</a></strong></p>
+            <p><strong>Call / WhatsApp: <a href={`tel:+91${PHONE}`}>+91  9716007900</a></strong></p>
           </div>
           <div><h4>Featured Projects</h4><div className="gold-rule"></div><ul>
             {["eldeco-live-by-the-greens", "eldeco-la-vida-bella", "eldeco-7-peaks-residences", "eldeco-quintessence", "eldeco-echoes-of-eden", "eldeco-whispers-of-wonder", "eldeco-ballads-of-bliss"].map((s) => <li key={s}><a href={`/projects/${s}.html`}>{bySlug[s].name}</a></li>)}

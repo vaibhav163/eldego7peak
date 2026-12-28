@@ -4,9 +4,9 @@
 window.SITE_CONFIG = {
   siteName: "Eldeco Group Projects —  ",
   domain: "https://www.eldecogrp.com",
-  phoneDisplay: "+91 8799756026",
-  phoneIntl: "918799756026",          // WhatsApp / tel number for ALL leads
-  whatsapp: "918799756026",
+  phoneDisplay: "+91  9716007900",
+  phoneIntl: "91 9716007900",          // WhatsApp / tel number for ALL leads
+  whatsapp: "91 9716007900",
   emailjs: {
     serviceId: "service_fkmfynb",
     templateId: "template_bdjcyq6",

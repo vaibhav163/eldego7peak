@@ -14,14 +14,14 @@ const wa = (t) => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 const IMG = "/assets/images/live-greens";
 
 export const LG_FAQS = [
-  { q: "What is the price of Eldeco Live By The Greens?", a: "Prices are available on request and vary by unit, floor, phase and availability. Call or WhatsApp +91 8799756026 to request the latest cost sheet before booking." },
+  { q: "What is the price of Eldeco Live By The Greens?", a: "Prices are available on request and vary by unit, floor, phase and availability. Call or WhatsApp +91  9716007900 to request the latest cost sheet before booking." },
   { q: "Where is Eldeco Live By The Greens located?", a: "Eldeco Live By The Greens is in Sector 150, Noida — the Sports City area. Nearby landmarks listed for the project include RPS International School (4 km), Sector 148 Metro Station on the Aqua Line (3–4 km) and the Noida–Greater Noida Expressway (4–5 km). Distances are approximate; verify routes before travel." },
-  { q: "What 2 BHK and 3 BHK configurations are offered?", a: "The project offers 2 & 3 BHK apartments in Sector 150, Noida. Floor plans are shared on WhatsApp on enquiry — message +91 8799756026 for layouts and current availability." },
+  { q: "What 2 BHK and 3 BHK configurations are offered?", a: "The project offers 2 & 3 BHK apartments in Sector 150, Noida. Floor plans are shared on WhatsApp on enquiry — message +91  9716007900 for layouts and current availability." },
   { q: "What is the phase-wise possession status?", a: "Eldeco Live By The Greens is an ongoing, phase-wise development. Registration, construction progress and possession details differ by phase — confirm the status of your selected phase on enquiry and on the UP RERA portal before booking." },
   { q: "How can I check the RERA registration details?", a: `The project is registered with UP RERA phase-wise: ${P.rera}. Please verify the registration and possession details independently at up-rera.in before booking.` },
   { q: "What amenities are available at the project?", a: "Amenities listed for the project include a clubhouse, cricket pitch, gym, swimming pool, half basketball court, jogging track, lawn tennis court and grass sloped seating. Availability and completion may vary by phase." },
-  { q: "How can I get the floor plans and brochure?", a: "Use the Get Floor Plans on WhatsApp or Request Brochure buttons on this page, or call +91 8799756026 — floor plans, the master plan and the brochure are shared on enquiry." },
-  { q: "How can I book a site visit?", a: "Fill the Book Your Site Visit form on this page with your preferred date, or call/WhatsApp +91 8799756026, and our team will arrange and accompany your visit to Sector 150, Noida. Visit appointments and unit availability are subject to confirmation." },
+  { q: "How can I get the floor plans and brochure?", a: "Use the Get Floor Plans on WhatsApp or Request Brochure buttons on this page, or call +91  9716007900 — floor plans, the master plan and the brochure are shared on enquiry." },
+  { q: "How can I book a site visit?", a: "Fill the Book Your Site Visit form on this page with your preferred date, or call/WhatsApp +91  9716007900, and our team will arrange and accompany your visit to Sector 150, Noida. Visit appointments and unit availability are subject to confirmation." },
 ];
 
 const CSS = `
