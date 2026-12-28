@@ -6,21 +6,21 @@ import { PHONE, WA } from "../config.js";
 // redesigned homepage / NewLayout pages do not use — so they never showed
 // on the home screen.
 const CSS = `
-.el-float{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:90;display:flex;flex-direction:column;gap:12px;align-items:flex-end;font-family:Montserrat,system-ui,sans-serif}
-.el-float a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;border-radius:999px;box-shadow:0 10px 28px rgba(5,61,42,.35);transition:transform .18s ease,box-shadow .18s ease}
+.el-float{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:90;display:flex;flex-direction:column;gap:9px;align-items:flex-end;font-family:Montserrat,system-ui,sans-serif}
+.el-float a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;border-radius:999px;box-shadow:0 10px 28px rgba(5,61,42,.35);transition:transform .18s ease,box-shadow .18s ease}
 .el-float a:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(5,61,42,.45)}
-.el-float .el-wa{background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;padding:12px 20px 12px 14px;border:2px solid rgba(255,255,255,.85)}
-.el-float .el-call{background:linear-gradient(135deg,#064e35,#053d2a);color:#fff;padding:12px 20px 12px 14px;border:2px solid #c9a227}
-.el-float svg{width:26px;height:26px;flex:none}
+.el-float .el-wa{background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;padding:8px 15px 8px 11px;border:2px solid rgba(255,255,255,.85)}
+.el-float .el-call{background:linear-gradient(135deg,#064e35,#053d2a);color:#fff;padding:8px 15px 8px 11px;border:2px solid #c9a227}
+.el-float svg{width:20px;height:20px;flex:none}
 .el-float .el-txt{display:flex;flex-direction:column;line-height:1.15;text-align:left}
-.el-float .el-txt small{font-size:.68rem;font-weight:600;letter-spacing:.6px;text-transform:uppercase;opacity:.85}
-.el-float .el-txt b{font-size:.98rem;letter-spacing:.2px}
+.el-float .el-txt small{font-size:.60rem;font-weight:600;letter-spacing:.6px;text-transform:uppercase;opacity:.85}
+.el-float .el-txt b{font-size:.85rem;letter-spacing:.2px}
 .el-float .el-call .el-txt b{color:#e8c877}
 @media(max-width:640px){
-  .el-float{right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));gap:10px}
-  .el-float a{width:58px;height:58px;padding:0;justify-content:center;border-radius:50%}
+  .el-float{right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));gap:8px}
+  .el-float a{width:48px;height:48px;padding:0;justify-content:center;border-radius:50%}
   .el-float .el-txt{display:none}
-  .el-float svg{width:29px;height:29px}
+  .el-float svg{width:23px;height:23px}
 }
 `;
 
