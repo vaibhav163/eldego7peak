@@ -1,6 +1,7 @@
 import React from "react";
 import { getRoute } from "./routes.jsx";
 import LeadPopup from "./components/LeadPopup.jsx";
+import FloatingButtons from "./components/FloatingButtons.jsx";
 
 // LeadPopup lives at the app root so it runs on EVERY page (home,
 // landing, area, projects list, project pages, blogs, about, contact)
@@ -10,6 +11,7 @@ export default function App({ path }) {
     <>
       {getRoute(path).element}
       <LeadPopup />
+      <FloatingButtons />
     </>
   );
 }

@@ -130,14 +130,7 @@ export function Footer({ hidePopup = false }) {
           <p>© 2026 eldecogrp.com —  . All rights reserved.</p>
         </div>
       </footer>
-      <div className="sticky-cta">
-        <a href={`tel:+91${PHONE}`}>📞 Call Now</a>
-        <a className="wa" href={`https://wa.me/${WA}`} target="_blank" rel="noopener">💬 WhatsApp</a>
-      </div>
-      <div className="float-cta">
-        <a className="fc-call" href={`tel:+91${PHONE}`} aria-label="Call us">📞</a>
-        <a className="fc-wa" href={`https://wa.me/${WA}`} target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
-      </div>
+      {/* Floating Call/WhatsApp render once from App.jsx (FloatingButtons) */}
       <Toast />
       {/* LeadPopup renders once from App.jsx (all pages) */}
     </>

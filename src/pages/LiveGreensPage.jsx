@@ -14,14 +14,14 @@ const wa = (t) => `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
 const IMG = "/assets/images/live-greens";
 
 export const LG_FAQS = [
-  { q: "What is the price of Eldeco Live By The Greens?", a: "Prices are available on request and vary by unit, floor, phase and availability. Call or WhatsApp +91  9716007900 to request the latest cost sheet before booking." },
+  { q: "What is the price of Eldeco Live By The Greens?", a: "Prices are available on request and vary by unit, floor, phase and availability. Call or WhatsApp +91 97160 07900 to request the latest cost sheet before booking." },
   { q: "Where is Eldeco Live By The Greens located?", a: "Eldeco Live By The Greens is in Sector 150, Noida — the Sports City area. Nearby landmarks listed for the project include RPS International School (4 km), Sector 148 Metro Station on the Aqua Line (3–4 km) and the Noida–Greater Noida Expressway (4–5 km). Distances are approximate; verify routes before travel." },
-  { q: "What 2 BHK and 3 BHK configurations are offered?", a: "The project offers 2 & 3 BHK apartments in Sector 150, Noida. Floor plans are shared on WhatsApp on enquiry — message +91  9716007900 for layouts and current availability." },
+  { q: "What 2 BHK and 3 BHK configurations are offered?", a: "The project offers 2 & 3 BHK apartments in Sector 150, Noida. Floor plans are shared on WhatsApp on enquiry — message +91 97160 07900 for layouts and current availability." },
   { q: "What is the phase-wise possession status?", a: "Eldeco Live By The Greens is an ongoing, phase-wise development. Registration, construction progress and possession details differ by phase — confirm the status of your selected phase on enquiry and on the UP RERA portal before booking." },
   { q: "How can I check the RERA registration details?", a: `The project is registered with UP RERA phase-wise: ${P.rera}. Please verify the registration and possession details independently at up-rera.in before booking.` },
   { q: "What amenities are available at the project?", a: "Amenities listed for the project include a clubhouse, cricket pitch, gym, swimming pool, half basketball court, jogging track, lawn tennis court and grass sloped seating. Availability and completion may vary by phase." },
-  { q: "How can I get the floor plans and brochure?", a: "Use the Get Floor Plans on WhatsApp or Request Brochure buttons on this page, or call +91  9716007900 — floor plans, the master plan and the brochure are shared on enquiry." },
-  { q: "How can I book a site visit?", a: "Fill the Book Your Site Visit form on this page with your preferred date, or call/WhatsApp +91  9716007900, and our team will arrange and accompany your visit to Sector 150, Noida. Visit appointments and unit availability are subject to confirmation." },
+  { q: "How can I get the floor plans and brochure?", a: "Use the Get Floor Plans on WhatsApp or Request Brochure buttons on this page, or call +91 97160 07900 — floor plans, the master plan and the brochure are shared on enquiry." },
+  { q: "How can I book a site visit?", a: "Fill the Book Your Site Visit form on this page with your preferred date, or call/WhatsApp +91 97160 07900, and our team will arrange and accompany your visit to Sector 150, Noida. Visit appointments and unit availability are subject to confirmation." },
 ];
 
 const CSS = `
@@ -502,7 +502,7 @@ export default function LiveGreensPage() {
               <a className="btn btn-solid" href="#enquire">Get Price Details</a>
               <a className="btn" href="#floorplans">View Floor Plans</a>
             </div>
-            <a className="lg-call" href={`tel:+91${PHONE}`}>📞 +91 87997 56026</a>
+            <a className="lg-call" href={`tel:+91${PHONE}`}>📞 +91 97160 07900</a>
           </div>
           <div className="lg-hero-photo">
             <img src={`${IMG}/hero.webp`} alt="Eldeco Live By The Greens towers at dusk — artistic impression" />
@@ -718,7 +718,7 @@ export default function LiveGreensPage() {
             <h3>Still Have Questions?</h3><div className="gold-rule" style={{ margin: "0 auto" }}></div>
             <p>Speak with our property advisory team for current prices, available units, floor plans and site visit assistance.</p>
             <a className="btn btn-gold" href={wa(`Hi, I have a question about ${P.name}, Sector 150, Noida.`)} target="_blank" rel="noopener">Chat on WhatsApp</a>
-            <a className="btn btn-wa" href={`tel:+91${PHONE}`}>📞 Call +91 87997 56026</a>
+            <a className="btn btn-wa" href={`tel:+91${PHONE}`}>📞 Call +91 97160 07900</a>
             <p className="fine">Independent property advisory</p>
           </div>
         </div>
@@ -763,7 +763,7 @@ export default function LiveGreensPage() {
               <div>{I.cal}<br />Schedule a Guided Site Visit</div>
             </div>
             <div className="lg-visit-btns">
-              <a className="btn btn-wa" href={`tel:+91${PHONE}`}>📞 Call +91 87997 56026</a>
+              <a className="btn btn-wa" href={`tel:+91${PHONE}`}>📞 Call +91 97160 07900</a>
               <a className="btn btn-wa" href={wa(`Hi, I want to plan a site visit to ${P.name}, Sector 150, Noida.`)} target="_blank" rel="noopener">Chat on WhatsApp</a>
             </div>
             <p className="fine">Independent property advisory</p>
@@ -780,7 +780,7 @@ export default function LiveGreensPage() {
         <div className="lg-cta">
           <div><h2>Looking for your next home?</h2><p>Get project details, pricing and site visit assistance.</p></div>
           <div className="lg-cta-btns">
-            <a className="btn btn-gold" href={`tel:+91${PHONE}`}>📞 Call +91 87997 56026</a>
+            <a className="btn btn-gold" href={`tel:+91${PHONE}`}>📞 Call +91 97160 07900</a>
             <a className="btn btn-wa" href={wa(`Hi, I am interested in ${P.name}, Sector 150, Noida. Please share details.`)} target="_blank" rel="noopener">WhatsApp Us</a>
           </div>
         </div>
@@ -788,7 +788,7 @@ export default function LiveGreensPage() {
           <div>
             <h3>  ELDECO</h3><div className="cp"> </div><div className="gold-rule"></div>
             <p>Explore Eldeco residential projects across Noida, Greater Noida and Yamuna Expressway.</p>
-            <p><strong>Call / WhatsApp: <a href={`tel:+91${PHONE}`}>+91 87997 56026</a></strong></p>
+            <p><strong>Call / WhatsApp: <a href={`tel:+91${PHONE}`}>+91 97160 07900</a></strong></p>
           </div>
           <div><h4>Featured Projects</h4><div className="gold-rule"></div><ul>
             {["eldeco-live-by-the-greens", "eldeco-la-vida-bella", "eldeco-7-peaks-residences", "eldeco-quintessence", "eldeco-echoes-of-eden", "eldeco-whispers-of-wonder", "eldeco-ballads-of-bliss"].map((s) => <li key={s}><a href={`/projects/${s}.html`}>{bySlug[s].name}</a></li>)}

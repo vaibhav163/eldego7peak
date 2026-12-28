@@ -374,7 +374,7 @@ export function AboutPage() {
               <div>{I.calendar}<b style={{ color: "#fff" }}>Site Visit Assistance</b></div>
             </div>
             <p>Speak to Our Property Advisor</p>
-            <p><a className="ab-phone" href={`tel:+91${PHONE}`}>+91 87997 56026</a></p>
+            <p><a className="ab-phone" href={`tel:+91${PHONE}`}>+91 97160 07900</a></p>
             <a className="btn btn-wa" href={WA_LINK} target="_blank" rel="noopener">Chat on WhatsApp</a>
           </div>
           <AdvisoryForm title="Get in Touch" />
@@ -391,7 +391,7 @@ export function AboutPage() {
 }
 
 export const CONTACT_FAQS = [
-  { q: "How can I enquire about Eldeco projects?", a: "Call or WhatsApp our property advisory team on +91 87997 56026, or submit the contact form with your preferred location, interested project and home configuration." },
+  { q: "How can I enquire about Eldeco projects?", a: "Call or WhatsApp our property advisory team on +91 97160 07900, or submit the contact form with your preferred location, interested project and home configuration." },
   { q: "Can I request the latest price and floor plans?", a: "Yes. Share the project name and configuration through the form, call or WhatsApp, and our team will share the latest price details and floor plans available for that project. Prices are shared on request and vary by unit, floor and availability." },
   { q: "How can I arrange a project site visit?", a: "Submit the enquiry form or message us on WhatsApp with your preferred project and a suitable date and time. Our team will confirm the visit appointment with you; visits are subject to confirmation." },
   { q: "Which locations do you cover?", a: "We cover Eldeco residential projects in Noida, Greater Noida and along the Yamuna Expressway — 23 projects are listed on this property guide." },
@@ -426,7 +426,7 @@ export function ContactPage() {
           <h2>Let&rsquo;s Find the Right Home for You</h2>
           <p>Connect with our property advisory team for Eldeco project information, pricing enquiries, floor plans and site visits across Noida, Greater Noida and the Yamuna Expressway.</p>
           <div className="ab-hero-btns">
-            <a className="btn btn-solid" href={`tel:+91${PHONE}`}>Call +91 87997 56026</a>
+            <a className="btn btn-solid" href={`tel:+91${PHONE}`}>Call +91 97160 07900</a>
             <a className="btn btn-outline" href={WA_LINK} target="_blank" rel="noopener">Chat on WhatsApp</a>
           </div>
           <p><a className="ab-link" href="#enquire">Send an Enquiry</a></p>
@@ -447,7 +447,7 @@ export function ContactPage() {
         <div className="ab-form-wrap">
           <div className="ab-form-dark">
             <h2>Contact Details</h2>
-            <div className="row">{I.phone}<div><h3>Call Us</h3><a className="ab-phone" href={`tel:+91${PHONE}`}>+91 87997 56026</a></div></div>
+            <div className="row">{I.phone}<div><h3>Call Us</h3><a className="ab-phone" href={`tel:+91${PHONE}`}>+91 97160 07900</a></div></div>
             <div className="row">{I.chat}<div><h3>WhatsApp Enquiries</h3><a className="btn btn-wa" href={WA_LINK} target="_blank" rel="noopener">Chat on WhatsApp</a></div></div>
             <div className="row">{I.pin}<div><h3>Areas We Serve</h3><p style={{ margin: 0 }}>Noida · Greater Noida · Yamuna Expressway</p></div></div>
             <p style={{ fontStyle: "italic" }}>Independent property advisory — not the official Eldeco Group website.</p>
@@ -499,7 +499,7 @@ export function ContactPage() {
           <aside className="ab-speak">
             <h3>Speak With Our Team</h3>
             <p>Have a question about a project or need help shortlisting a home?</p>
-            <a className="btn btn-wa" href={`tel:+91${PHONE}`}>+91 87997 56026</a>
+            <a className="btn btn-wa" href={`tel:+91${PHONE}`}>+91 97160 07900</a>
             <a className="btn btn-gold" href={WA_LINK} target="_blank" rel="noopener">Chat on WhatsApp</a>
           </aside>
         </div>

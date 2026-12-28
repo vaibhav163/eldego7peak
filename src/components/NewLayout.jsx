@@ -211,7 +211,7 @@ export function NewFooter({ hidePopup = false }) {
               <p>Get project details, pricing and site visit assistance.</p>
             </div>
             <div className="nd-cta-btns">
-              <a className="btn btn-gold" href={`tel:+91${PHONE}`}>📞 Call +91 87997 56026</a>
+              <a className="btn btn-gold" href={`tel:+91${PHONE}`}>📞 Call +91 97160 07900</a>
               <a className="btn btn-wa" href={wa("Hi, I am interested in Eldeco projects. Please share details.")} target="_blank" rel="noopener">WhatsApp Us</a>
             </div>
           </div>
@@ -221,7 +221,7 @@ export function NewFooter({ hidePopup = false }) {
               <div className="cp"> </div>
               <div className="gold-rule"></div>
               <p>Explore Eldeco residential projects across Noida, Greater Noida and Yamuna Expressway.</p>
-              <p><strong>Call / WhatsApp: <a href={`tel:+91${PHONE}`}>+91 87997 56026</a></strong></p>
+              <p><strong>Call / WhatsApp: <a href={`tel:+91${PHONE}`}>+91 97160 07900</a></strong></p>
             </div>
             <div>
               <h4>Featured Projects</h4>

@@ -55,7 +55,7 @@ export function projectDesc(p) {
     `Explore ${p.name} at ${p.location} — ${p.config} .
      Status: ${p.status}.` +
     (rera ? ` RERA: ${rera}.` : "") +
-    ` Price on Request. View floor plans, amenities, gallery & location advantages. Enquire: +91  9716007900.`
+    ` Price on Request. View floor plans, amenities, gallery & location advantages. Enquire: +91 97160 07900.`
   );
 }
 

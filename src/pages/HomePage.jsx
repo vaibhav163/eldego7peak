@@ -15,7 +15,7 @@ export const HOME_FAQS = [
   },
   {
     q: "What is the price of Eldeco flats in Noida?",
-    a: "Prices for all projects on this site are on request, as the official Eldeco Group project pages do not publish prices. Call or WhatsApp +91  9716007900 to get the current price, payment plan and unit availability for any project.",
+    a: "Prices for all projects on this site are on request, as the official Eldeco Group project pages do not publish prices. Call or WhatsApp +91 97160 07900 to get the current price, payment plan and unit availability for any project.",
   },
   {
     q: "Which Eldeco projects offer 2, 3 and 4 BHK apartments?",
@@ -31,7 +31,7 @@ export const HOME_FAQS = [
   },
   {
     q: "How can I book a site visit?",
-    a: "Call or WhatsApp +91  9716007900, or send the enquiry form on this page, and our team will arrange and accompany your site visit to any Eldeco project in Noida, Greater Noida or on Yamuna Expressway.",
+    a: "Call or WhatsApp +91 97160 07900, or send the enquiry form on this page, and our team will arrange and accompany your site visit to any Eldeco project in Noida, Greater Noida or on Yamuna Expressway.",
   },
   {
     q: "Is this the official Eldeco Group website?",
@@ -661,7 +661,7 @@ export default function HomePage() {
               <li><i>✓</i> Schedule a Site Visit</li>
             </ul>
             <div className="hp-form-contact">
-              <a className="hp-call" href={`tel:+91${PHONE}`}>📞 Call +91 87997 56026</a>
+              <a className="hp-call" href={`tel:+91${PHONE}`}>📞 Call +91 97160 07900</a>
               <a className="btn btn-wa" href={wa("Hi, I am interested in Eldeco projects. Please share price details and availability.")} target="_blank" rel="noopener">Chat on WhatsApp</a>
             </div>
             <div className="hp-form-photo">
@@ -685,7 +685,7 @@ export default function HomePage() {
               <p>Get project details, pricing and site visit assistance.</p>
             </div>
             <div className="hp-cta-btns">
-              <a className="btn btn-gold" href={`tel:+91${PHONE}`}>📞 Call +91 87997 56026</a>
+              <a className="btn btn-gold" href={`tel:+91${PHONE}`}>📞 Call +91 97160 07900</a>
               <a className="btn btn-wa" href={wa("Hi, I am interested in Eldeco projects. Please share details.")} target="_blank" rel="noopener">WhatsApp Us</a>
             </div>
           </div>
@@ -695,7 +695,7 @@ export default function HomePage() {
               <div className="cp"> </div>
               <div className="gold-rule"></div>
               <p>Explore Eldeco residential projects across Noida, Greater Noida and Yamuna Expressway.</p>
-              <p><strong>Call / WhatsApp: <a href={`tel:+91${PHONE}`}>+91 87997 56026</a></strong></p>
+              <p><strong>Call / WhatsApp: <a href={`tel:+91${PHONE}`}>+91 97160 07900</a></strong></p>
             </div>
             <div>
               <h4>Featured Projects</h4>

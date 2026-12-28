@@ -118,7 +118,7 @@ export const BLOGS = [
 <p>If Omicron 1A fits your preferred location and budget, consider scheduling a site visit before making your final decision.</p>
 <p>Explore more <a href="/">Eldeco projects in Noida and Greater Noida</a> and find a home that complements your lifestyle.</p>
 <p><strong>For project enquiries, price lists and site visit assistance:</strong><br />
-Call or WhatsApp: <a href="tel:+91 9716007900">+91 87997 56026</a><br />
+Call or WhatsApp: <a href="tel:+919716007900">+91 97160 07900</a><br />
 Website: <a href="/">https://www.eldecogrp.com/</a></p>
 <p><em>Disclaimer: This website is operated by an authorized real estate channel partner and is not the official Eldeco Group website. Project specifications, prices, amenities and availability are subject to change. Buyers should independently verify all information with the developer and <a href="https://www.up-rera.in/" target="_blank" rel="noopener">UP RERA</a>.</em></p>
 `,
