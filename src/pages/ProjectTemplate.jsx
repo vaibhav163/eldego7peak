@@ -243,7 +243,7 @@ export default function ProjectTemplate({ p }) {
       <style>{LG_CSS + EXTRA_CSS}</style>
       <header className="lg-head">
         <div className="wrap">
-          <a className="lg-logo" href="/"><b><img src="../../public/assets/images/logo/eldeco-logo.png" alt="Eldeco" /></b></a>
+        <a className="lg-logo" href="/" aria-label="ELDECO — Home"><img src="/assets/images/logo/eldeco-logo.png" alt="Eldeco Logo" width="120" height="40" /></a>
           <button className="lg-burger" aria-label="Menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>☰</button>
           <nav className={`lg-nav${menu ? " open" : ""}`}>
             <a href="/">Home</a><a href="/projects.html">Projects</a>
