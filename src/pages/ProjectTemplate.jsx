@@ -272,7 +272,7 @@ export default function ProjectTemplate({ p }) {
             <a className="lg-call" href={`tel:+91${PHONE}`}>📞 +91 97160 07900</a>
           </div>
           <div className="lg-hero-photo">
-            <img src={isLG(p) ? `${LG_IMG}/hero.webp` : p.images.hero} alt={`${p.name}, ${p.location}${isLG(p) ? " — artistic impression" : " — official project image"}`} />
+            <img src={isLG(p) ? `${LG_IMG}/hero.webp` : p.slug==="eldeco-quintessence"?"/assets/images/40088cfa-4903-469c-8f5f-21e30f3df48a-Photoroom.png":p.images.hero} alt={`${p.name}, ${p.location}${isLG(p) ? " — artistic impression" : " — official project image"}`} />
             <span className="lg-illus">{isLG(p) ? "Artistic impression" : "Official project image"}</span>
           </div>
         </div>
