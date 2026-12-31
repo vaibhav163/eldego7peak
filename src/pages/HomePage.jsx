@@ -438,7 +438,7 @@ export default function HomePage() {
               <a className="btn btn-outline" href="#enquire">Get Price Details</a>
             </div>
           </div>
-          <img className="hp-hero-photo" src="/assets/images/home/hero.webp" alt="Eldeco residential towers with landscaped greens in Noida" />
+          <img className="hp-hero-photo" src="/assets/images/40088cfa-4903-469c-8f5f-21e30f3df48a-Photoroom.png" alt="Eldeco residential towers with landscaped greens in Noida" />
         </div>
         <div className="hp-stats">
           <div className="wrap">
