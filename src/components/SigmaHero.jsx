@@ -24,5 +24,5 @@ return (<div className="sh"><style>{CSS}</style>
 <h3>Tower {tower} — choose your floor</h3>
 <p>{floor===null?"Ground to 30th floor. Pick one to enquire on WhatsApp.":"Selected: Tower "+tower+", "+floorLabel(floor)+"."}</p>
 <div className="sh-floors" role="group" aria-label={"Floors in Tower "+tower}>{FLOORS.map((f)=>(<button key={f} type="button" className={floor===f?"sel":""} aria-pressed={floor===f} aria-label={floorLabel(f)} onClick={()=>setFloor(f)}>{f===0?"G":f}</button>))}</div>
-<a className="sh-cta" href={WA(enquiry)} target="_blank" rel="noreferrer">{floor===null?"Enquire on WhatsApp":"WhatsApp enquiry · Tower "+tower+", "+floorLabel(floor)}</a></div>)}
+<a className="sh-cta" href={"https://wa.me/"+WA+"?text="+encodeURIComponent(enquiry)} target="_blank" rel="noreferrer">{floor===null?"Enquire on WhatsApp":"WhatsApp enquiry · Tower "+tower+", "+floorLabel(floor)}</a></div>)}
 </div>);}
