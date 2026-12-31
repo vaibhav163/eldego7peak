@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import { PROJECTS } from "../data/projects.js";
 import { PHONE, WA } from "../config.js";
 import { enquiryWhatsAppUrl, sendEnquiryEmail, showToast, trackConversion } from "../lib/site.js";
+import SigmaHero from "../components/SigmaHero.jsx";
 
 // Homepage redesign preview — coded sections from the owner's 9 reference
 // images (18 Dec 2026). Photos are cropped from the reference photo areas
@@ -438,7 +439,7 @@ export default function HomePage() {
               <a className="btn btn-outline" href="#enquire">Get Price Details</a>
             </div>
           </div>
-          <img className="hp-hero-photo" src="/assets/images/40088cfa-4903-469c-8f5f-21e30f3df48a-Photoroom.png" alt="Eldeco residential towers with landscaped greens in Noida" />
+          <SigmaHero />
         </div>
         <div className="hp-stats">
           <div className="wrap">
