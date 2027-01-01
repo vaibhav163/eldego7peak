@@ -2,7 +2,7 @@
 // Shipped static copy of the site config (the React bundle uses src/config.js;
 // both carry the same values, including the EmailJS keys used for enquiries).
 window.SITE_CONFIG = {
-  siteName: "Eldeco Group Projects —  ",
+  siteName: "Eldeco Group Projects",
   domain: "https://www.eldecogrp.com",
   phoneDisplay: "+91 97160 07900",
   phoneIntl: "919716007900",          // WhatsApp / tel number for ALL leads
@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
     templateId: "template_bdjcyq6",
     publicKey: "xLfYDZXLlR6IeQ-C6"
   },
-  ga4Id: "",                          // TODO: paste GA4 measurement ID (G-XXXXXXX)
+  ga4Id: "G-SQVEVCLS63",              // GA4 measurement ID (tag in page head)
   metaPixelId: "",                    // TODO: paste Meta Pixel ID
   // Central image map — replace any image by editing its path here / in assets/images/
   images: {

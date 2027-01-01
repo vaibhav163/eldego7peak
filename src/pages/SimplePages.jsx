@@ -237,7 +237,7 @@ const LOCATIONS = [
 export function AboutPage() {
   return (
     <NdPage>
-      <style>{AB_CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: AB_CSS }} />
       <section className="ab-hero" style={{ padding: 0 }}>
         <div className="ab-hero-copy">
           <NdCrumbs items={[["Home", "/"], ["About Eldeco Group", ""]]} />
@@ -395,7 +395,7 @@ export const CONTACT_FAQS = [
   { q: "Can I request the latest price and floor plans?", a: "Yes. Share the project name and configuration through the form, call or WhatsApp, and our team will share the latest price details and floor plans available for that project. Prices are shared on request and vary by unit, floor and availability." },
   { q: "How can I arrange a project site visit?", a: "Submit the enquiry form or message us on WhatsApp with your preferred project and a suitable date and time. Our team will confirm the visit appointment with you; visits are subject to confirmation." },
   { q: "Which locations do you cover?", a: "We cover Eldeco residential projects in Noida, Greater Noida and along the Yamuna Expressway — 23 projects are listed on this property guide." },
-  { q: "Is this the official Eldeco Group website?", a: "No. eldecogrp.com is an independent property advisory website operated by an  , not the official Eldeco Group website. Please verify project details and RERA registration on the official website and UP RERA before purchase." },
+  { q: "Is this the official Eldeco Group website?", a: "No. eldecogrp.com is an independent property advisory website, not the official Eldeco Group website. Please verify project details and RERA registration on the official website and UP RERA before purchase." },
 ];
 
 function FaqAccordion({ faqs }) {
@@ -417,7 +417,7 @@ function FaqAccordion({ faqs }) {
 export function ContactPage() {
   return (
     <NdPage active="Contact">
-      <style>{AB_CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: AB_CSS }} />
       <section className="ab-hero" style={{ padding: 0 }}>
         <div className="ab-hero-copy">
           <NdCrumbs items={[["Home", "/"], ["Contact Us", ""]]} />

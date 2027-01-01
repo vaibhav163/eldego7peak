@@ -33,7 +33,7 @@ function faqs({ subject, city, sectors, projects, statusQ, statusA }) {
   return [
     {
       q: `What is the price of ${subject} in ${city}?`,
-      a: `The price of ${subject} in ${city} varies based on the location, project, configuration and possession status. Prices on this page are on request — for the latest price and availability, get in touch with our team on  9716007900.`,
+      a: `The price of ${subject} in ${city} varies based on the location, project, configuration and possession status. Prices on this page are on request — for the latest price and availability, get in touch with our team on 9716007900.`,
     },
     {
       q: `Which locations are best for buying ${subject} in ${city}?`,
@@ -229,7 +229,7 @@ export const NEW_DESIGN_PAGES = {
       sectors: "Sector 150 (ongoing Live By The Greens), Sector 119 and Sector 93A Expressway (completed projects) and Sector 48 are the locations where Eldeco projects in Noida are available on this page.",
       projects: "11 Eldeco projects in Noida — Live By The Greens (Sector 150, ongoing) and completed Aamantran, Edge, Inspire and Magnolia Park (Sector 119), The Studio, Sylvan View, Olympia, Utopia and The Klasse (Sector 93A), and Ananda (Sector 48).",
       statusQ: "Are ready-to-move Eldeco projects available in Noida?",
-      statusA: "Yes — 10 completed Eldeco projects in Sector 119, Sector 93A Expressway and Sector 48 may have ready-to-move or resale options, subject to current availability. Call or WhatsApp  9716007900 to check before planning a visit.",
+      statusA: "Yes — 10 completed Eldeco projects in Sector 119, Sector 93A Expressway and Sector 48 may have ready-to-move or resale options, subject to current availability. Call or WhatsApp 9716007900 to check before planning a visit.",
     }),
     formProject: "Projects in Noida",
     enquireSlug: "eldeco-live-by-the-greens",
@@ -493,7 +493,7 @@ export const NEW_DESIGN_PAGES = {
       sectors: "Omicron 1A (7 Peaks Residences), Sigma 3 (Quintessence) and Sector 12 (La Vida Bella) are the locations where Eldeco 4 BHK options in Greater Noida are available on this page.",
       projects: "Eldeco 7 Peaks Residences (Omicron 1A, new launch), Eldeco Quintessence (Sigma 3, new launch) and Eldeco La Vida Bella (Sector 12, ongoing) offer 4 BHK configurations in Greater Noida.",
       statusQ: "Are ready-to-move 4 BHK flats available in Greater Noida?",
-      statusA: "There is no completed Eldeco project in Greater Noida with a 4 BHK configuration on our list — all three options are new launch or ongoing, so these are fresh bookings. Call or WhatsApp  9716007900 for price and floor plans.",
+      statusA: "There is no completed Eldeco project in Greater Noida with a 4 BHK configuration on our list — all three options are new launch or ongoing, so these are fresh bookings. Call or WhatsApp 9716007900 for price and floor plans.",
     }),
     formProject: "4 BHK Flats in Greater Noida",
     enquireSlug: "eldeco-7-peaks-residences",
@@ -583,7 +583,7 @@ export const NEW_DESIGN_PAGES = {
       sectors: "Sector 150 (ongoing Live By The Greens), Sector 119 and Sector 93A Expressway (completed projects) and Sector 48 are the locations where Eldeco residential projects in Noida are available on this page.",
       projects: "11 Eldeco residential projects in Noida — Live By The Greens (Sector 150, ongoing) and completed Aamantran, Edge, Inspire and Magnolia Park (Sector 119), The Studio, Sylvan View, Olympia, Utopia and The Klasse (Sector 93A), and Ananda (Sector 48).",
       statusQ: "Are ready-to-move residential projects available in Noida?",
-      statusA: "Yes — 10 completed Eldeco residential projects in Sector 119, Sector 93A Expressway and Sector 48 may have ready-to-move or resale options, subject to current availability. Call or WhatsApp  9716007900 to check before planning a visit.",
+      statusA: "Yes — 10 completed Eldeco residential projects in Sector 119, Sector 93A Expressway and Sector 48 may have ready-to-move or resale options, subject to current availability. Call or WhatsApp 9716007900 to check before planning a visit.",
     }),
     formProject: "Residential Projects in Noida",
     enquireSlug: "eldeco-live-by-the-greens",
@@ -858,7 +858,7 @@ export const NEW_DESIGN_PAGES = {
       },
       {
         q: "What is the price of Eldeco new launch projects in Greater Noida?",
-        a: "Prices for both new launches are on request and vary by configuration and floor. For the latest price, floor plans and payment plan, get in touch with our team on  9716007900.",
+        a: "Prices for both new launches are on request and vary by configuration and floor. For the latest price, floor plans and payment plan, get in touch with our team on 9716007900.",
       },
       {
         q: "Are these new launch projects RERA registered?",
@@ -924,7 +924,7 @@ export const NEW_DESIGN_PAGES = {
       <>
         <strong>No Eldeco new-launch project in Noida at the moment.</strong> The 6 projects below are
         alternatives — 1 ongoing project in Noida (Sector 150) and 5 current new launches in Greater Noida and
-        on the Yamuna Expressway. Call or WhatsApp <strong> 9716007900</strong> to be notified when Eldeco
+        on the Yamuna Expressway. Call or WhatsApp <strong>9716007900</strong> to be notified when Eldeco
         announces its next Noida launch.
       </>
     ),
@@ -981,7 +981,7 @@ export const NEW_DESIGN_PAGES = {
       },
       {
         q: "What is the price of these alternative projects?",
-        a: "Prices for the ongoing Sector 150 project and all five nearby new launches are on request. For the latest price, floor plans and availability, get in touch with our team on  9716007900.",
+        a: "Prices for the ongoing Sector 150 project and all five nearby new launches are on request. For the latest price, floor plans and availability, get in touch with our team on 9716007900.",
       },
       {
         q: "How will I know when Eldeco launches a new project in Noida?",
@@ -1083,7 +1083,7 @@ export const NEW_DESIGN_PAGES = {
       },
       {
         q: "What is the price of Eldeco new launch projects in Yamuna Expressway?",
-        a: "Prices for all three Sector 22D new launches are on request. For the latest price, floor plans and payment plan, get in touch with our team on  9716007900.",
+        a: "Prices for all three Sector 22D new launches are on request. For the latest price, floor plans and payment plan, get in touch with our team on 9716007900.",
       },
       {
         q: "Are these Yamuna Expressway new launches RERA registered?",
@@ -1193,7 +1193,7 @@ export const NEW_DESIGN_PAGES = {
       },
       {
         q: "What is the price of upcoming Eldeco projects?",
-        a: "Prices for all five current new launches are on request. For the latest price, floor plans and payment plan, get in touch with our team on  9716007900.",
+        a: "Prices for all five current new launches are on request. For the latest price, floor plans and payment plan, get in touch with our team on 9716007900.",
       },
       {
         q: "Are there any rumoured Eldeco launch dates for 2027?",
@@ -1260,7 +1260,7 @@ export const NEW_DESIGN_PAGES = {
       <>
         <strong>No Eldeco 5 BHK flat is currently available</strong> in Noida, Greater Noida or on the Yamuna
         Expressway. The 5 projects below are 4 BHK alternatives. For a 5 BHK requirement, call or WhatsApp{" "}
-        <strong> 9716007900</strong> and we will inform you if a 5 BHK Eldeco launch is announced.
+        <strong>9716007900</strong> and we will inform you if a 5 BHK Eldeco launch is announced.
       </>
     ),
     tabs: [
@@ -1317,7 +1317,7 @@ export const NEW_DESIGN_PAGES = {
       },
       {
         q: "What is the price of these 4 BHK alternatives?",
-        a: "Prices for all 4 BHK alternatives on this page are on request. For the latest price, floor plans and availability, get in touch with our team on  9716007900.",
+        a: "Prices for all 4 BHK alternatives on this page are on request. For the latest price, floor plans and availability, get in touch with our team on 9716007900.",
       },
       {
         q: "How will I know if Eldeco launches a 5 BHK project?",
@@ -1379,7 +1379,7 @@ export const NEW_DESIGN_PAGES = {
       <>
         <strong>No Eldeco commercial project is currently listed</strong> in Noida, Greater Noida or on the Yamuna
         Expressway. The 7 projects below are residential alternatives. For a shop, office or showroom requirement,
-        call or WhatsApp <strong> 9716007900</strong> and we will check current availability.
+        call or WhatsApp <strong>9716007900</strong> and we will check current availability.
       </>
     ),
     tabs: [
@@ -1439,7 +1439,7 @@ export const NEW_DESIGN_PAGES = {
       },
       {
         q: "What is the price of these residential alternatives?",
-        a: "Prices for all residential alternatives on this page are on request. For the latest price, floor plans and availability, get in touch with our team on  9716007900.",
+        a: "Prices for all residential alternatives on this page are on request. For the latest price, floor plans and availability, get in touch with our team on 9716007900.",
       },
       {
         q: "What are the key things to check before buying any property?",

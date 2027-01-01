@@ -418,7 +418,7 @@ function LeadForm({ kind }) {
       <label className="consent"><input type="checkbox" name="consent" required /><span>I agree to be contacted about this property enquiry.</span></label>
       <button type="submit" className="btn btn-solid" disabled={sending}>{sending ? "Sending…" : visit ? "Request a Site Visit" : "Request Details"}</button>
       {!visit ? <a className="btn wa-btn" href={wa(`Hi, I am interested in ${P.name}, Sector 150, Noida. Please share price, floor plans and site visit details.`)} target="_blank" rel="noopener">Chat on WhatsApp</a> : null}
-      <p className="fine">{visit ? "Visit appointments and unit availability are subject to confirmation." : "Enquiries handled by an  ."}</p>
+      <p className="fine">{visit ? "Visit appointments and unit availability are subject to confirmation." : "Enquiries are handled by our sales team."}</p>
     </form>
   );
 }
@@ -454,6 +454,7 @@ export default function LiveGreensPage() {
   const [plan, setPlan] = useState("Master Plan");
   const [galTab, setGalTab] = useState("All Photos");
   const [galAll, setGalAll] = useState(false);
+  const [lightbox, setLightbox] = useState(null);
   const [openFaq, setOpenFaq] = useState(0);
   const related = ["eldeco-aamantran", "eldeco-edge", "eldeco-inspire", "eldeco-olympia"].map((s) => bySlug[s]).filter(Boolean);
 
@@ -475,7 +476,7 @@ export default function LiveGreensPage() {
 
   return (
     <div className="lg">
-      <style>{CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: CSS }} />
       <header className="lg-head">
         <div className="wrap">
           <a className="lg-logo" href="/"><b>  ELDECO</b><span> </span></a>
@@ -569,11 +570,11 @@ export default function LiveGreensPage() {
           <p>Designed for active living, these <strong>2 &amp; 3 BHK apartments in Sector 150, Noida</strong> bring together outdoor recreation, fitness and social spaces.</p>
         </div>
         <div className="lg-amen">
-          <figure className="big"><img src={`${IMG}/amen-cricket.webp`} alt="Cricket pitch —  " loading="lazy" /><figcaption>Cricket Pitch</figcaption><span className="lg-illus"> </span></figure>
-          <figure><img src={`${IMG}/amen-clubhouse.webp`} alt="Clubhouse —  " loading="lazy" /><figcaption>Clubhouse</figcaption><span className="lg-illus"> </span></figure>
-          <figure><img src={`${IMG}/amen-pool.webp`} alt="Swimming pool —  " loading="lazy" /><figcaption>Swimming Pool</figcaption><span className="lg-illus"> </span></figure>
-          <figure><img src={`${IMG}/amen-gym.webp`} alt="Gym —  " loading="lazy" /><figcaption>Gym</figcaption><span className="lg-illus"> </span></figure>
-          <figure><img src={`${IMG}/amen-tennis.webp`} alt="Lawn tennis court —  " loading="lazy" /><figcaption>Lawn Tennis Court</figcaption><span className="lg-illus"> </span></figure>
+          <figure className="big"><img src={`${IMG}/amen-cricket.webp`} alt="Cricket pitch" loading="lazy" /><figcaption>Cricket Pitch</figcaption><span className="lg-illus"> </span></figure>
+          <figure><img src={`${IMG}/amen-clubhouse.webp`} alt="Clubhouse" loading="lazy" /><figcaption>Clubhouse</figcaption><span className="lg-illus"> </span></figure>
+          <figure><img src={`${IMG}/amen-pool.webp`} alt="Swimming pool" loading="lazy" /><figcaption>Swimming Pool</figcaption><span className="lg-illus"> </span></figure>
+          <figure><img src={`${IMG}/amen-gym.webp`} alt="Gym" loading="lazy" /><figcaption>Gym</figcaption><span className="lg-illus"> </span></figure>
+          <figure><img src={`${IMG}/amen-tennis.webp`} alt="Lawn tennis court" loading="lazy" /><figcaption>Lawn Tennis Court</figcaption><span className="lg-illus"> </span></figure>
         </div>
         <div className="lg-amen-strip">
           <div>{I.ball} Half Basketball Court</div>
@@ -682,17 +683,25 @@ export default function LiveGreensPage() {
           ))}
         </div>
         <div className="lg-gal">
-          {galShown.map((g) => <figure key={g.src} className={g.big && galTab === "All Photos" ? "big" : ""}><img src={g.src} alt={g.alt} loading="lazy" /></figure>)}
+          {galShown.map((g) => <figure key={g.src} className={g.big && galTab === "All Photos" ? "big" : ""} onClick={() => setLightbox(g.src)} style={{ cursor: "zoom-in" }}><img src={g.src} alt={g.alt} loading="lazy" /></figure>)}
         </div>
         {galAll ? (
           <div className="lg-gal-extra">
-            {P.images.gallery.map((g, i) => <figure key={g}><img src={g} alt={`Eldeco Live By The Greens official project image ${i + 1}`} loading="lazy" /></figure>)}
+            {P.images.gallery.map((g, i) => <figure key={g} onClick={() => setLightbox(g)} style={{ cursor: "zoom-in" }}><img src={g} alt={`Eldeco Live By The Greens official project image ${i + 1}`} loading="lazy" /></figure>)}
           </div>
         ) : null}
         <p className="note">Illustrative previews above; full gallery shows official project images.</p>
         <div style={{ textAlign: "center", marginTop: 18 }}>
           <button className="btn" onClick={() => setGalAll(!galAll)}>{galAll ? "Hide Full Gallery" : "View Full Gallery →"}</button>
         </div>
+        {lightbox ? (
+          <div role="dialog" aria-label="Gallery photo" onClick={() => setLightbox(null)}
+            style={{ position: "fixed", inset: 0, background: "rgba(0,0,0,.88)", zIndex: 200, display: "flex", alignItems: "center", justifyContent: "center", padding: 20, cursor: "zoom-out" }}>
+            <img src={lightbox} alt="Gallery photo enlarged" style={{ maxWidth: "100%", maxHeight: "92vh", borderRadius: 10 }} />
+            <button type="button" aria-label="Close" onClick={() => setLightbox(null)}
+              style={{ position: "absolute", top: 16, right: 20, background: "#fff", border: 0, borderRadius: "50%", width: 40, height: 40, fontSize: 20, cursor: "pointer" }}>×</button>
+          </div>
+        ) : null}
       </div>
       <div className="lg-status"><div className="wrap">
         <div><h3>Construction Status &amp; Site Updates</h3><p>Request the latest phase-wise construction photographs and possession information.</p></div>
@@ -816,7 +825,7 @@ export default function LiveGreensPage() {
             <li><a href="/residential-projects-in-noida.html">Residential Projects in Noida</a></li>
           </ul></div>
         </div>
-        <p className="lg-disclaimer"><strong>Disclaimer:</strong> eldecogrp.com is operated by an   and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.</p>
+        <p className="lg-disclaimer"><strong>Disclaimer:</strong> eldecogrp.com is an independent property advisory website and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.</p>
         <div className="lg-legal">
           <span>© 2026 eldecogrp.com</span>
           <span className="ext">

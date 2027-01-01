@@ -614,10 +614,10 @@ function BhkLandingPage({ page, matchesOverride = null }) {
 
   return (
     <div className="nd">
-      <style>{ND_CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: ND_CSS }} />
       <NewHeader />
       <main className="noida2">
-        <style>{noidaStyles}</style>
+        <style dangerouslySetInnerHTML={{ __html: noidaStyles }} />
 
         {/* Hero */}
         <section className="n-hero">
@@ -640,7 +640,7 @@ function BhkLandingPage({ page, matchesOverride = null }) {
               </a>
             </div>
             <div className="n-hero-photo">
-              <img src={cfg.heroImg} alt={cfg.heroAlt} fetchPriority="high" />
+              <img src={cfg.heroImg} alt={cfg.heroAlt} fetchpriority="high" />
             </div>
           </div>
         </section>
@@ -887,12 +887,12 @@ export default function LandingPage({ page }) {
   const alternatives = page.alternatives ? page.alternatives() : [];
   return (
     <div className="nd">
-      <style>{ND_CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: ND_CSS }} />
       {/* Generic-template hero sits on a dark photo overlay (style.css
           .hero), so its heading/lead must be light — ND_CSS heading colour
           is dark green for light backgrounds. Only pages without a design
           config reach this branch; designed pages are unaffected. */}
-      <style>{`.nd .hero h1{color:#fff;font-size:3rem;line-height:1.15;margin:16px 0 0}.nd .hero .lead{color:#eef6e9;font-size:1.12rem;line-height:1.65;max-width:820px}@media(max-width:640px){.nd .hero h1{font-size:2.3rem}}`}</style>
+      <style dangerouslySetInnerHTML={{ __html: `.nd .hero h1{color:#fff;font-size:3rem;line-height:1.15;margin:16px 0 0}.nd .hero .lead{color:#eef6e9;font-size:1.12rem;line-height:1.65;max-width:820px}@media(max-width:640px){.nd .hero h1{font-size:2.3rem}}` }} />
       <NewHeader />
       <main>
         <section className="hero">

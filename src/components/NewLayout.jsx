@@ -267,12 +267,12 @@ export function NewFooter({ hidePopup = false }) {
                 <li><a href="/4-bhk-flats.html">4 BHK Flats</a></li>
                 <li><a href="/5-bhk-flats.html">5 BHK Flats</a></li>
                 <li><a href="/residential-projects.html">Residential Projects</a></li>
-                <li><a href="/eldeco-commercial-projects.html">Commercial Projects</a></li>
+                <li><a href="/commercial-projects.html">Commercial Projects</a></li>
               </ul>
             </div>
           </div>
           <p className="nd-disclaimer">
-            <strong>Disclaimer:</strong> eldecogrp.com is operated by an   and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.
+            <strong>Disclaimer:</strong> eldecogrp.com is an independent property advisory website and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.
           </p>
           <div className="nd-legal">
             <span>© 2026 eldecogrp.com</span>
@@ -292,7 +292,7 @@ export function NewFooter({ hidePopup = false }) {
 export function NdPage({ active = "", hidePopup = false, children }) {
   return (
     <div className="nd">
-      <style>{ND_CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: ND_CSS }} />
       <NewHeader active={active} />
       <main>{children}</main>
       <NewFooter hidePopup={hidePopup} />

@@ -15,7 +15,7 @@ function LegacyAreaPage({ area }) {
   const projects = PROJECTS.filter((p) => p.area === area.area);
   return (
     <div className="nd">
-      <style>{ND_CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: ND_CSS }} />
       <NewHeader />
       <main>
         <section className="hero">

@@ -136,7 +136,7 @@ function LeadForm({ p, kind }) {
       <label className="consent"><input type="checkbox" name="consent" required /><span>I agree to be contacted about this property enquiry.</span></label>
       <button type="submit" className="btn btn-solid" disabled={sending}>{sending ? "Sending…" : visit ? "Request a Site Visit" : "Request Details"}</button>
       {!visit ? <a className="btn wa-btn" href={wa(`Hi, I am interested in ${p.name}, ${p.location}. Please share price, floor plans and site visit details.`)} target="_blank" rel="noopener">Chat on WhatsApp</a> : null}
-      <p className="fine">{visit ? (isCompleted(p) ? "Visits are arranged against currently available resale/rental units, subject to confirmation." : "Visit appointments and unit availability are subject to confirmation.") : "Enquiries handled by an  ."}</p>
+      <p className="fine">{visit ? (isCompleted(p) ? "Visits are arranged against currently available resale/rental units, subject to confirmation." : "Visit appointments and unit availability are subject to confirmation.") : "Enquiries are handled by our sales team."}</p>
     </form>
   );
 }
@@ -193,6 +193,7 @@ export default function ProjectTemplate({ p }) {
     : ["All Photos", "Hero View", ...(gallery.length > 1 ? ["More Views"] : [])];
   const [galTab, setGalTab] = useState("All Photos");
   const [galAll, setGalAll] = useState(false);
+  const [lightbox, setLightbox] = useState(null);
   const [openFaq, setOpenFaq] = useState(0);
   const done = isCompleted(p);
   const faqs = projectFaqs(p);
@@ -240,7 +241,7 @@ export default function ProjectTemplate({ p }) {
 
   return (
     <div className="lg">
-      <style>{LG_CSS + EXTRA_CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: LG_CSS + EXTRA_CSS }} />
       <header className="lg-head">
         <div className="wrap">
         <a className="lg-logo" href="/" aria-label="ELDECO — Home"><img src="/assets/images/logo/eldeco-logo.png" alt="Eldeco Logo" width="120" height="40" /></a>
@@ -507,17 +508,25 @@ export default function ProjectTemplate({ p }) {
           ))}
         </div>
         <div className="lg-gal">
-          {galItems.map((g) => <figure key={g.src} className={g.big ? "big" : ""}><img src={g.src} alt={g.alt} loading="lazy" /></figure>)}
+          {galItems.map((g) => <figure key={g.src} className={g.big ? "big" : ""} onClick={() => setLightbox(g.src)} style={{ cursor: "zoom-in" }}><img src={g.src} alt={g.alt} loading="lazy" /></figure>)}
         </div>
         {galAll ? (
           <div className="lg-gal-extra">
-            {gallery.map((g, i) => <figure key={g}><img src={g} alt={`${p.name} official project image ${i + 1}`} loading="lazy" /></figure>)}
+            {gallery.map((g, i) => <figure key={g} onClick={() => setLightbox(g)} style={{ cursor: "zoom-in" }}><img src={g} alt={`${p.name} official project image ${i + 1}`} loading="lazy" /></figure>)}
           </div>
         ) : null}
         <p className="note">{isLG(p) ? "Illustrative previews above; full gallery shows official project images." : done ? "Official project image from the Eldeco Group website." : "Official project images from the Eldeco Group website."}</p>
         {gallery.length > 1 ? (
           <div style={{ textAlign: "center", marginTop: 18 }}>
             <button className="btn" onClick={() => setGalAll(!galAll)}>{galAll ? "Hide Full Gallery" : "View Full Gallery →"}</button>
+          </div>
+        ) : null}
+        {lightbox ? (
+          <div role="dialog" aria-label="Gallery photo" onClick={() => setLightbox(null)}
+            style={{ position: "fixed", inset: 0, background: "rgba(0,0,0,.88)", zIndex: 200, display: "flex", alignItems: "center", justifyContent: "center", padding: 20, cursor: "zoom-out" }}>
+            <img src={lightbox} alt="Gallery photo enlarged" style={{ maxWidth: "100%", maxHeight: "92vh", borderRadius: 10 }} />
+            <button type="button" aria-label="Close" onClick={() => setLightbox(null)}
+              style={{ position: "absolute", top: 16, right: 20, background: "#fff", border: 0, borderRadius: "50%", width: 40, height: 40, fontSize: 20, cursor: "pointer" }}>×</button>
           </div>
         ) : null}
       </div>
@@ -648,7 +657,7 @@ export default function ProjectTemplate({ p }) {
             <li><a href="/residential-projects-in-noida.html">Residential Projects in Noida</a></li>
           </ul></div>
         </div>
-        <p className="lg-disclaimer"><strong>Disclaimer:</strong> eldecogrp.com is operated by an   and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.</p>
+        <p className="lg-disclaimer"><strong>Disclaimer:</strong> eldecogrp.com is an independent property advisory website and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.</p>
         <div className="lg-legal">
           <span>© 2026 eldecogrp.com</span>
           <span className="ext">

@@ -35,7 +35,7 @@ export default function FloatingButtons() {
   const waText = encodeURIComponent("Hi, I am interested in Eldeco projects. Please share price, floor plans and site visit details.");
   return (
     <>
-      <style>{CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: CSS }} />
       <div className="el-float">
         <a className="el-call" href={`tel:+91${PHONE}`} aria-label={`Call +91 ${PHONE}`}>
           {CALL_ICON}

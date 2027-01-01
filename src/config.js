@@ -1,6 +1,6 @@
 // ============ SITE CONFIG — edit everything from here ============
 export const SITE_CONFIG = {
-  siteName: "Eldeco Group Projects —  ",
+  siteName: "Eldeco Group Projects",
   domain: "https://www.eldecogrp.com",
   phoneDisplay: "+91 97160 07900",
   phone: "9716007900",
@@ -13,7 +13,7 @@ export const SITE_CONFIG = {
     publicKey: "xLfYDZXLlR6IeQ-C6",
     apiUrl: "https://api.emailjs.com/api/v1.0/email/send",
   },
-  ga4Id: "", // TODO: paste GA4 measurement ID (G-XXXXXXX)
+  ga4Id: "G-SQVEVCLS63", // GA4 tag also in src/lib/head.js
   metaPixelId: "", // TODO: paste Meta Pixel ID
   // Central image map — replace any image by editing its path here / in assets/images/
   images: {
@@ -26,4 +26,4 @@ export const SITE_CONFIG = {
 export const DOMAIN = SITE_CONFIG.domain;
 export const PHONE = SITE_CONFIG.phone;
 export const WA = SITE_CONFIG.whatsapp;
-export const DISCLAIMER = "  — this is not the official Eldeco Group website.";
+export const DISCLAIMER = "eldecogrp.com is an independent property advisory website and is not the official Eldeco Group website.";

@@ -52,10 +52,9 @@ export function projectDesc(p) {
   if (p.seoDesc) return p.seoDesc;
   const rera = firstRera(p.rera);
   return (
-    `Explore ${p.name} at ${p.location} — ${p.config} .
-     Status: ${p.status}.` +
+    `Explore ${p.name} at ${p.location} — ${p.config}. Status: ${p.status}.` +
     (rera ? ` RERA: ${rera}.` : "") +
-    ` Price on Request. View floor plans, amenities, gallery & location advantages. Enquire: +91 97160 07900.`
+    ` Price on Request. Enquire: +91 97160 07900.`
   );
 }
 

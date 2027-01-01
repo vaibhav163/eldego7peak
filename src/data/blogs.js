@@ -19,7 +19,7 @@ export const BLOGS = [
       { q: "Where is Eldeco 7 Peaks Residences located?", a: "The project is situated in Sector Omicron 1A, Greater Noida, Uttar Pradesh." },
       { q: "Is Eldeco 7 Peaks suitable for family living?", a: "Its spacious apartment configurations, landscaped areas and planned recreational facilities may appeal to families seeking a comfortable residential environment." },
       { q: "Is Eldeco 7 Peaks RERA registered?", a: "Yes. The published UP RERA registration number is UPRERAPRJ106523/01/2026. Buyers should verify the registration and declared completion timeline on the UP RERA portal." },
-      { q: "How can I get the latest Eldeco 7 Peaks price and brochure?", a: "Visit our website or contact our property enquiry team on  9716007900 to request the latest pricing, brochure, floor plans and availability. The price is on request." },
+      { q: "How can I get the latest Eldeco 7 Peaks price and brochure?", a: "Visit our website or contact our property enquiry team on 9716007900 to request the latest pricing, brochure, floor plans and availability. The price is on request." },
     ],
     bodyHtml: `
 <p>Buying a home is about much more than choosing an apartment with a good floor plan. You want a neighbourhood where your children can grow, your parents can enjoy peaceful mornings, and you can return after a busy day to a comfortable living space.</p>
@@ -120,15 +120,15 @@ export const BLOGS = [
 <p><strong>For project enquiries, price lists and site visit assistance:</strong><br />
 Call or WhatsApp: <a href="tel:+919716007900">+91 97160 07900</a><br />
 Website: <a href="/">https://www.eldecogrp.com/</a></p>
-<p><em>Disclaimer: This website is operated by an authorized real estate channel partner and is not the official Eldeco Group website. Project specifications, prices, amenities and availability are subject to change. Buyers should independently verify all information with the developer and <a href="https://www.up-rera.in/" target="_blank" rel="noopener">UP RERA</a>.</em></p>
+<p><em>Disclaimer: This website is is not the official Eldeco Group website. Project specifications, prices, amenities and availability are subject to change. Buyers should independently verify all information with the developer and <a href="https://www.up-rera.in/" target="_blank" rel="noopener">UP RERA</a>.</em></p>
 `,
   },
   {
     slug: "eldeco-whispers-of-wonder-sector-22d-yamuna-expressway",
     projectSlug: "eldeco-whispers-of-wonder",
     title: "Eldeco Whispers of Wonder: New Residential Launch in Sector 22D, Yamuna Expressway, Greater Noida",
-    metaTitle: "Eldeco Whispers of Wonder Sector 22D Yamuna Expressway — 3 BR VRV Homes, Price & RERA | Eldeco Blogs",
-    desc: "Eldeco Whispers of Wonder in Sector 22D, Yamuna Expressway, Greater Noida offers 3 BR VRV air-conditioned homes. Launched 2 September 2025, RERA UPRERAPRJ752382/09/2025, price on request — amenities, location and FAQs inside.",
+    metaTitle: "Eldeco Whispers of Wonder, Sector 22D — Price & RERA",
+    desc: "Eldeco Whispers of Wonder, Sector 22D Yamuna Expressway — 3 BR VRV homes, RERA UPRERAPRJ752382/09/2025, price on request. FAQs inside.",
     date: "2026-12-17",
     dateLabel: "17 December 2026",
     cover: "/assets/images/blogs/eldeco-whispers-of-wonder-sector-22d.webp",
@@ -238,7 +238,7 @@ Website: <a href="/">https://www.eldecogrp.com/</a></p>
 
 <h2>Explore Eldeco Whispers of Wonder</h2>
 <p>Discover 3 BR VRV air-conditioned homes in Sector 22D, Yamuna Expressway, Greater Noida.</p>
-<p>Visit the <a href="/projects/eldeco-whispers-of-wonder.html">project page</a> and enquire today for the latest project details, pricing and availability, or call or WhatsApp <strong> 9716007900</strong>.</p>
+<p>Visit the <a href="/projects/eldeco-whispers-of-wonder.html">project page</a> and enquire today for the latest project details, pricing and availability, or call or WhatsApp <strong>9716007900</strong>.</p>
 `,
   },
   {
@@ -259,7 +259,7 @@ Website: <a href="/">https://www.eldecogrp.com/</a></p>
       },
       {
         q: "What is the price of Eldeco Quintessence?",
-        a: "The price is on request — no price is published on the official Eldeco Group project page yet. Call or WhatsApp  9716007900 for the latest price, payment plan and availability.",
+        a: "The price is on request — no price is published on the official Eldeco Group project page yet. Call or WhatsApp 9716007900 for the latest price, payment plan and availability.",
       },
       {
         q: "What apartment sizes are available at Eldeco Quintessence?",
@@ -304,11 +304,11 @@ Website: <a href="/">https://www.eldecogrp.com/</a></p>
 
 <h2>Eldeco Quintessence Apartment Configurations</h2>
 <p>The development offers <strong>3 BHK and 4 BHK apartments</strong>, catering to different family sizes, lifestyle preferences and residential requirements. The larger 4 BHK residences are intended for bigger families and buyers seeking more spacious accommodation, with the additional bedroom offering flexibility for multigenerational living, guests, a private study or a dedicated home office.</p>
-<p>Exact apartment sizes, carpet areas and floor plans are not published on the official page yet. Homebuyers searching for premium <a href="/3-bhk-flats-in-greater-noida.html">3 BHK flats in Greater Noida</a> or <a href="/4-bhk-flats-in-greater-noida.html">4 BHK flats in Greater Noida</a> can call or WhatsApp us on <strong> 9716007900</strong> — we will share the approved floor plans as soon as they are officially released.</p>
+<p>Exact apartment sizes, carpet areas and floor plans are not published on the official page yet. Homebuyers searching for premium <a href="/3-bhk-flats-in-greater-noida.html">3 BHK flats in Greater Noida</a> or <a href="/4-bhk-flats-in-greater-noida.html">4 BHK flats in Greater Noida</a> can call or WhatsApp us on <strong>9716007900</strong> — we will share the approved floor plans as soon as they are officially released.</p>
 
 <h2>Eldeco Quintessence Price</h2>
 <p>The price of Eldeco Quintessence is <strong>on request</strong> — no price is published on the official Eldeco Group project page yet, and we do not publish indicative or rumoured rates as if they were official. When the official price is released, the total cost may additionally include applicable GST, preferential location charges, maintenance deposits, parking charges, stamp duty and registration fees, as specified by the developer.</p>
-<p>For the latest verified pricing and availability, refer to the dedicated <a href="/projects/eldeco-quintessence.html">Eldeco Quintessence project page</a> or enquire on call or WhatsApp at <strong> 9716007900</strong>.</p>
+<p>For the latest verified pricing and availability, refer to the dedicated <a href="/projects/eldeco-quintessence.html">Eldeco Quintessence project page</a> or enquire on call or WhatsApp at <strong>9716007900</strong>.</p>
 
 <h2>Lifestyle Amenities and Clubhouse Facilities</h2>
 <p>The official project page lists lifestyle facilities including:</p>
@@ -343,7 +343,7 @@ Website: <a href="/">https://www.eldecogrp.com/</a></p>
 
 <h2>Launch Status — What Is Confirmed and What Is Not</h2>
 <p>Eldeco Quintessence is listed as a <strong>new launch</strong> on the official Eldeco Group website. However, the official launch date, booking process, payment plans and allotment procedure have not been published yet, and no RERA registration number is shown on the official page at the time of writing.</p>
-<p>Our advice is simple: review the project registration, approved floor plans and official pricing only after they are formally announced, and verify the RERA registration at <a href="https://www.up-rera.in/" target="_blank" rel="noopener">up-rera.in</a> before making any financial commitment. Call or WhatsApp <strong> 9716007900</strong> and we will inform you as soon as the official details are released.</p>
+<p>Our advice is simple: review the project registration, approved floor plans and official pricing only after they are formally announced, and verify the RERA registration at <a href="https://www.up-rera.in/" target="_blank" rel="noopener">up-rera.in</a> before making any financial commitment. Call or WhatsApp <strong>9716007900</strong> and we will inform you as soon as the official details are released.</p>
 
 <h2>Other Eldeco Residential Projects in Greater Noida</h2>
 <p>Eldeco Quintessence is part of a wider residential portfolio across Greater Noida and its surrounding regions. Homebuyers researching new residential projects may also explore:</p>
@@ -360,7 +360,7 @@ Website: <a href="/">https://www.eldecogrp.com/</a></p>
 
 <h2>Final Thoughts</h2>
 <p>Eldeco Quintessence is planned around a residential vision where modern architecture, wellness and greenery come together, with 3 &amp; 4 BHK apartments in Sigma 3, Greater Noida. As official details — floor plans, pricing and RERA registration — are released, they will provide greater clarity for buyers.</p>
-<p>Visit our <a href="/projects/eldeco-quintessence.html">Eldeco Quintessence project page</a> for verified information and future updates, or call or WhatsApp <strong> 9716007900</strong> to register your interest.</p>
+<p>Visit our <a href="/projects/eldeco-quintessence.html">Eldeco Quintessence project page</a> for verified information and future updates, or call or WhatsApp <strong>9716007900</strong> to register your interest.</p>
 `,
   },
 ];

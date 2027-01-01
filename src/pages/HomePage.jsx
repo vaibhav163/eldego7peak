@@ -36,7 +36,7 @@ export const HOME_FAQS = [
   },
   {
     q: "Is this the official Eldeco Group website?",
-    a: "No. This   is operated by an   for Eldeco Group projects in Noida, Greater Noida and Yamuna Expressway — it is not the official Eldeco Group website. Project details here are sourced from the official Eldeco Group website, eldecogroup.com.",
+    a: "No. This is an independent property advisory website for Eldeco Group projects in Noida, Greater Noida and Yamuna Expressway — it is not the official Eldeco Group website. Project details here are sourced from the official Eldeco Group website, eldecogroup.com.",
   },
 ];
 
@@ -405,7 +405,7 @@ export default function HomePage() {
 
   return (
     <div className="hp">
-      <style>{CSS}</style>
+      <style dangerouslySetInnerHTML={{ __html: CSS }} />
 
       <header className="hp-head">
         <div className="wrap">
@@ -525,7 +525,7 @@ export default function HomePage() {
             ].map((c) => (
               <article className="hp-lcard" key={c.tag}>
                 <div className="hp-lcard-img">
-                  <img src={`/assets/images/home/${c.img}.webp`} alt={`${c.title} —  `} loading="lazy" />
+                  <img src={`/assets/images/home/${c.img}.webp`} alt={`${c.title}`} loading="lazy" />
                   <span className="hp-illus"> </span>
                 </div>
                 <div className="hp-lcard-body">
@@ -555,7 +555,7 @@ export default function HomePage() {
             ].map((c) => (
               <article className="hp-lcard" key={c.img}>
                 <div className="hp-lcard-img">
-                  <img src={`/assets/images/home/${c.img}.webp`} alt={`${c.title} —  `} loading="lazy" />
+                  <img src={`/assets/images/home/${c.img}.webp`} alt={`${c.title}`} loading="lazy" />
                   <span className="hp-illus"> </span>
                 </div>
                 <div className="hp-lcard-body">
@@ -579,7 +579,7 @@ export default function HomePage() {
       <section className="hp-cream">
         <div className="wrap hp-split">
           <div className="hp-photo hp-about-photo">
-            <img src="/assets/images/home/about.webp" alt="Eldeco residential community with landscaped gardens —  " loading="lazy" />
+            <img src="/assets/images/home/about.webp" alt="Eldeco residential community with landscaped gardens" loading="lazy" />
             <span className="hp-illus"> </span>
           </div>
           <div className="hp-about">
@@ -603,7 +603,7 @@ export default function HomePage() {
       <section>
         <div className="wrap hp-why-grid">
           <div className="hp-photo hp-why-photo">
-            <img src="/assets/images/home/why.webp" alt="Eldeco clubhouse and landscaped greens —  " loading="lazy" />
+            <img src="/assets/images/home/why.webp" alt="Eldeco clubhouse and landscaped greens" loading="lazy" />
             <span className="hp-illus"> </span>
           </div>
           <div className="hp-why-copy">
@@ -631,7 +631,7 @@ export default function HomePage() {
             <h2>Frequently Asked Questions</h2>
             <p>Find answers about Eldeco residential projects, apartment configurations, pricing and site visits across Noida, Greater Noida and Yamuna Expressway.</p>
             <div className="hp-photo hp-faq-photo">
-              <img src="/assets/images/home/faq.webp" alt="Eldeco apartment balconies and greens —  " loading="lazy" />
+              <img src="/assets/images/home/faq.webp" alt="Eldeco apartment balconies and greens" loading="lazy" />
               <span className="hp-illus"> </span>
             </div>
           </div>
@@ -666,7 +666,7 @@ export default function HomePage() {
               <a className="btn btn-wa" href={wa("Hi, I am interested in Eldeco projects. Please share price details and availability.")} target="_blank" rel="noopener">Chat on WhatsApp</a>
             </div>
             <div className="hp-form-photo">
-              <img src="/assets/images/home/form.webp" alt="Landscaped gardens at an Eldeco residential project —  " loading="lazy" />
+              <img src="/assets/images/home/form.webp" alt="Landscaped gardens at an Eldeco residential project" loading="lazy" />
               <span className="hp-illus"> </span>
             </div>
           </div>
@@ -742,12 +742,12 @@ export default function HomePage() {
                 <li><a href="/4-bhk-flats.html">4 BHK Flats</a></li>
                 <li><a href="/5-bhk-flats.html">5 BHK Flats</a></li>
                 <li><a href="/residential-projects.html">Residential Projects</a></li>
-                <li><a href="/eldeco-commercial-projects.html">Commercial Projects</a></li>
+                <li><a href="/commercial-projects.html">Commercial Projects</a></li>
               </ul>
             </div>
           </div>
           <p className="hp-disclaimer">
-            <strong>Disclaimer:</strong> eldecogrp.com is operated by an   and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.
+            <strong>Disclaimer:</strong> eldecogrp.com is an independent property advisory website and is not the official Eldeco Group website. Project details, prices, availability and images are for reference and should be independently verified before purchase.
           </p>
           <div className="hp-legal">
             <span>© 2026 eldecogrp.com</span>
